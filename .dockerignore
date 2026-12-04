@@ -1,0 +1,8 @@
+data/
+results/
+.git/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.unlazy/

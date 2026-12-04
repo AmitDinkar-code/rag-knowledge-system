@@ -1,0 +1,33 @@
+services:
+  ragkb:
+    build: .
+    image: ragkb:1.0.0
+    ports:
+      - "8000:8000"
+    environment:
+      # Models are open-weights and fetched on first start; no API key exists
+      # anywhere in this system.
+      RAGKB_LOG_LEVEL: INFO
+      RAGKB_RERANK: "false"      # measured default: see RERANKING.md
+      HF_HOME: /models
+    volumes:
+      # Persist the model cache so a restart does not re-download ~3 GB, and the
+      # index so it survives the container.
+      - model-cache:/models
+      - ./data:/app/data
+    # One worker by design: each worker loads its own copy of every model.
+    # Scaling is horizontal (more replicas), not more workers per container.
+    deploy:
+      resources:
+        limits:
+          memory: 8G
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8000/health | grep -q '\"ready\":true'"]
+      interval: 30s
+      timeout: 10s
+      start_period: 240s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  model-cache:

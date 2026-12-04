@@ -1,0 +1,32 @@
+# ---------------------------------------------------------------------------
+# Regenerable artefacts.
+#
+# Nothing here is required to reproduce the project: the corpus is fetched and
+# SHA-256 verified by scripts/fetch_corpus.py against the committed
+# data/corpus_manifest.json, and the index is rebuilt from it in ~55 s by
+# scripts/build_index.py. Committing ~100 MB of RFC text and float32 vectors
+# would add no information that the manifest and the build script do not
+# already pin exactly.
+# ---------------------------------------------------------------------------
+data/corpus/
+data/index/
+data/index_variants/
+data/logs/
+
+# Runtime and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

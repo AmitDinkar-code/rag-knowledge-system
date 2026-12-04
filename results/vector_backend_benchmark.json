@@ -1,0 +1,35 @@
+{
+  "n_vectors": 2779,
+  "dim": 384,
+  "top_k": 10,
+  "n_queries": 65,
+  "repeats": 5,
+  "backends": {
+    "flat": {
+      "build_seconds": 0.0,
+      "latency_ms": {
+        "p50": 0.0758,
+        "p95": 0.109,
+        "p99": 0.145,
+        "mean": 0.0789,
+        "min": 0.045,
+        "max": 0.3311
+      },
+      "recall_vs_exact": 1.0,
+      "index_bytes": 4268544
+    },
+    "faiss": {
+      "build_seconds": 0.2418,
+      "latency_ms": {
+        "p50": 0.0935,
+        "p95": 0.1164,
+        "p99": 0.1303,
+        "mean": 0.0931,
+        "min": 0.0628,
+        "max": 0.1475
+      },
+      "recall_vs_exact": 0.9985,
+      "index_bytes": 4268544
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "passed": 86,
+  "failed": 0,
+  "exit_code": 0,
+  "suites": [
+    "test_api.py",
+    "test_bm25_reference.py",
+    "test_ingestion.py",
+    "test_robustness.py"
+  ],
+  "environment": {
+    "python": "3.13.9",
+    "platform": "Darwin arm64",
+    "timestamp": "2026-09-11T18:15:30"
+  },
+  "reproduce": "python3 -m pytest tests/ -q"
+}

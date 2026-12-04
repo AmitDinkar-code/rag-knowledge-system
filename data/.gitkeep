@@ -1,0 +1,4 @@
+Corpus and index live here and are intentionally not committed.
+Recreate them with:
+    python3 scripts/fetch_corpus.py       # 34 RFCs, SHA-256 verified
+    python3 scripts/build_index.py --rebuild

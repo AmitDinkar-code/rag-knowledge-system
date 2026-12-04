@@ -1,0 +1,121 @@
+{
+  "environment": {
+    "platform": "Darwin arm64",
+    "python": "3.13.9",
+    "timestamp": "2026-09-11T17:33:00"
+  },
+  "base_url": "http://127.0.0.1:8000",
+  "generate": false,
+  "top_k": 5,
+  "service_health": {
+    "status": "ok",
+    "ready": true,
+    "uptime_seconds": 18.56,
+    "documents": 34,
+    "chunks": 2779,
+    "index_backend": "flat",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "detail": {
+      "load_error": null,
+      "counters": {
+        "queries": 0,
+        "errors": 0,
+        "abstentions": 0,
+        "ingests": 0,
+        "retrieval_only": 0
+      }
+    }
+  },
+  "runs": [
+    {
+      "concurrency": 1,
+      "requests": 200,
+      "generate": false,
+      "wall_seconds": 4.056,
+      "throughput_rps": 49.31,
+      "success": 200,
+      "errors": 0,
+      "error_rate": 0.0,
+      "status_codes": {
+        "200": 200
+      },
+      "p50_ms": 16.76,
+      "p95_ms": 28.36,
+      "p99_ms": 164.11,
+      "mean_ms": 20.24,
+      "max_ms": 185.2
+    },
+    {
+      "concurrency": 2,
+      "requests": 200,
+      "generate": false,
+      "wall_seconds": 2.307,
+      "throughput_rps": 86.69,
+      "success": 200,
+      "errors": 0,
+      "error_rate": 0.0,
+      "status_codes": {
+        "200": 200
+      },
+      "p50_ms": 20.99,
+      "p95_ms": 36.93,
+      "p99_ms": 46.99,
+      "mean_ms": 23.04,
+      "max_ms": 48.7
+    },
+    {
+      "concurrency": 4,
+      "requests": 200,
+      "generate": false,
+      "wall_seconds": 3.742,
+      "throughput_rps": 53.45,
+      "success": 200,
+      "errors": 0,
+      "error_rate": 0.0,
+      "status_codes": {
+        "200": 200
+      },
+      "p50_ms": 46.79,
+      "p95_ms": 208.29,
+      "p99_ms": 224.24,
+      "mean_ms": 74.5,
+      "max_ms": 239.24
+    },
+    {
+      "concurrency": 8,
+      "requests": 200,
+      "generate": false,
+      "wall_seconds": 2.22,
+      "throughput_rps": 90.09,
+      "success": 200,
+      "errors": 0,
+      "error_rate": 0.0,
+      "status_codes": {
+        "200": 200
+      },
+      "p50_ms": 85.28,
+      "p95_ms": 116.56,
+      "p99_ms": 126.33,
+      "mean_ms": 88.2,
+      "max_ms": 131.07
+    },
+    {
+      "concurrency": 16,
+      "requests": 200,
+      "generate": false,
+      "wall_seconds": 2.722,
+      "throughput_rps": 73.47,
+      "success": 200,
+      "errors": 0,
+      "error_rate": 0.0,
+      "status_codes": {
+        "200": 200
+      },
+      "p50_ms": 210.5,
+      "p95_ms": 247.72,
+      "p99_ms": 252.64,
+      "mean_ms": 212.34,
+      "max_ms": 263.47
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8
+rank_bm25>=0.2.2      # independent reference for the BM25 correctness test
+faiss-cpu>=1.8        # optional ANN backend, benchmarked in INDEXING.md
+matplotlib>=3.7       # plots in results/

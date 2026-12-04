@@ -1,0 +1,3882 @@
+{
+  "environment": {
+    "python": "3.13.9",
+    "platform": "Darwin 27.0.0 arm64",
+    "torch": "2.13.0",
+    "device": "mps",
+    "timestamp": "2026-09-11T16:17:40"
+  },
+  "config": {
+    "embed_model": "BAAI/bge-small-en-v1.5",
+    "method": "hybrid",
+    "fusion": "weighted",
+    "dense_weight": 0.5,
+    "rerank": false,
+    "reranker": null,
+    "generator": "Qwen/Qwen2.5-1.5B-Instruct",
+    "top_k": 5,
+    "temperature": 0.0,
+    "support_threshold": 0.6,
+    "index_dir": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/index"
+  },
+  "summary": {
+    "n_queries": 65,
+    "n_answerable": 52,
+    "n_abstain_expected": 13,
+    "evidence_hit_rate": 0.7885,
+    "answer_rate_on_answerable": 0.7692,
+    "abstention_rate_on_answerable": 0.2308,
+    "correct_abstention_rate": 0.7692,
+    "unsupported_answer_rate_on_abstain_queries": 0.2308,
+    "keyword_recall_answered": 0.6917,
+    "keyword_recall_all_answerable": 0.5321,
+    "citation_validity_rate": 1.0,
+    "citation_correctness_rate_answered": 0.725,
+    "citation_completeness_answered": 0.6458,
+    "answers_with_zero_citations": 0,
+    "mean_citations_per_answer": 1.45,
+    "uncited_assertive_sentence_rate": 0.0358,
+    "mean_support_ratio": 0.9599,
+    "supported_sentence_rate": 0.975,
+    "latency_ms": {
+      "p50": 11712.392,
+      "p95": 65071.658,
+      "p99": 98633.102,
+      "mean": 19486.20023076923,
+      "min": 4383.638,
+      "max": 98633.102
+    },
+    "generation_latency_ms": {
+      "p50": 11624.821,
+      "p95": 64951.581,
+      "p99": 98536.08,
+      "mean": 19383.997615384615,
+      "min": 4299.903,
+      "max": 98536.08
+    }
+  },
+  "by_category": {
+    "ambiguous": {
+      "n": 5,
+      "abstention_rate": 0.4,
+      "evidence_hit_rate": null,
+      "keyword_recall": null,
+      "citation_correctness": null,
+      "mean_support_ratio": 0.963
+    },
+    "direct_lookup": {
+      "n": 15,
+      "abstention_rate": 0.0667,
+      "evidence_hit_rate": 0.8667,
+      "keyword_recall": 0.7381,
+      "citation_correctness": 0.7857,
+      "mean_support_ratio": 0.967
+    },
+    "exact_term": {
+      "n": 10,
+      "abstention_rate": 0.2,
+      "evidence_hit_rate": 0.9,
+      "keyword_recall": 0.625,
+      "citation_correctness": 0.875,
+      "mean_support_ratio": 1.0
+    },
+    "multi_document": {
+      "n": 6,
+      "abstention_rate": 0.1667,
+      "evidence_hit_rate": 0.6667,
+      "keyword_recall": 0.5333,
+      "citation_correctness": 0.4,
+      "mean_support_ratio": 0.9081
+    },
+    "multi_hop": {
+      "n": 5,
+      "abstention_rate": 0.4,
+      "evidence_hit_rate": 1.0,
+      "keyword_recall": 0.6111,
+      "citation_correctness": 0.6667,
+      "mean_support_ratio": 0.9243
+    },
+    "numerical": {
+      "n": 8,
+      "abstention_rate": 0.125,
+      "evidence_hit_rate": 1.0,
+      "keyword_recall": 1.0,
+      "citation_correctness": 0.8571,
+      "mean_support_ratio": 0.959
+    },
+    "semantic": {
+      "n": 8,
+      "abstention_rate": 0.625,
+      "evidence_hit_rate": 0.25,
+      "keyword_recall": 0.2778,
+      "citation_correctness": 0.3333,
+      "mean_support_ratio": 0.9445
+    },
+    "unanswerable": {
+      "n": 8,
+      "abstention_rate": 1.0,
+      "evidence_hit_rate": null,
+      "keyword_recall": null,
+      "citation_correctness": null,
+      "mean_support_ratio": null
+    }
+  },
+  "per_query": [
+    {
+      "qid": "q001",
+      "category": "direct_lookup",
+      "query": "What does the GET method do in HTTP?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The GET method requests transfer of a current representation of the target resource [S3].",
+      "citations": [
+        "RFC 9110 \u00a79.1"
+      ],
+      "gold": [
+        "rfc9110 \u00a79.3.1"
+      ],
+      "retrieved": [
+        "RFC 9110 \u00a79.2.3",
+        "RFC 9110 \u00a79.3.1",
+        "RFC 9110 \u00a79.1",
+        "RFC 9110 \u00a79.3.1",
+        "RFC 9110 \u00a76.4.1"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [
+        "1 claim citation(s) were re-attributed to the retrieved source that actually supports them"
+      ],
+      "timing": {
+        "embed_ms": 24.175,
+        "dense_ms": 1.378,
+        "bm25_ms": 0.774,
+        "fuse_ms": 0.089,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 3.903,
+        "total_ms": 7333.723,
+        "generation_ms": 7299.666
+      },
+      "sentences": [
+        {
+          "sentence": "The GET method requests transfer of a current representation of the target resource [S3].",
+          "labels": [
+            "S3"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q002",
+      "category": "direct_lookup",
+      "query": "What is the 404 status code?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The 404 (Not Found) status code indicates that the origin server did not find a current representation for the target resource or is not willing to disclose that one exists [S1].",
+      "citations": [
+        "RFC 9110 \u00a715.5.5"
+      ],
+      "gold": [
+        "rfc9110 \u00a715.5.5"
+      ],
+      "retrieved": [
+        "RFC 9110 \u00a715.5.5",
+        "RFC 9110 \u00a715.5.11",
+        "RFC 9110 \u00a715.1",
+        "RFC 9110 \u00a715",
+        "RFC 9110 \u00a715.5.4"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 35.489,
+        "dense_ms": 1.124,
+        "bm25_ms": 0.674,
+        "fuse_ms": 0.142,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.276,
+        "total_ms": 10298.641,
+        "generation_ms": 10252.752
+      },
+      "sentences": [
+        {
+          "sentence": "The 404 (Not Found) status code indicates that the origin server did not find a current representation for the target resource or is not willing to disclose that one exists [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q003",
+      "category": "direct_lookup",
+      "query": "What does the 429 status code mean?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The 429 status code indicates that the user has sent too many requests in a given amount of time ('rate limiting') [S2]. Responses with the 429 status code SHOULD include details explaining the condition, and MAY include a Retry-After header indicating how long to wait before making a new request [S2].",
+      "citations": [
+        "RFC 6585 \u00a74"
+      ],
+      "gold": [
+        "rfc6585 \u00a74"
+      ],
+      "retrieved": [
+        "RFC 6585 \u00a77.2",
+        "RFC 6585 \u00a74",
+        "RFC 9110 \u00a715",
+        "RFC 6585 \u00a73",
+        "RFC 9110 \u00a716.2.2"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 2,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [
+        "1 claim citation(s) were re-attributed to the retrieved source that actually supports them"
+      ],
+      "timing": {
+        "embed_ms": 41.765,
+        "dense_ms": 0.773,
+        "bm25_ms": 8.482,
+        "fuse_ms": 0.189,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 3.709,
+        "total_ms": 16632.139,
+        "generation_ms": 16503.146
+      },
+      "sentences": [
+        {
+          "sentence": "The 429 status code indicates that the user has sent too many requests in a given amount of time ('rate limiting') [S2].",
+          "labels": [
+            "S2"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        },
+        {
+          "sentence": "Responses with the 429 status code SHOULD include details explaining the condition, and MAY include a Retry-After header indicating how long to wait before making a new request [S2].",
+          "labels": [
+            "S2"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q004",
+      "category": "direct_lookup",
+      "query": "What is the purpose of the ETag header field?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The 'ETag' field in a response provides the current entity tag for the selected representation, as determined at the conclusion of handling the request [S2].",
+      "citations": [
+        "RFC 9110 \u00a78.8.3"
+      ],
+      "gold": [
+        "rfc9110 \u00a78.8.3"
+      ],
+      "retrieved": [
+        "RFC 9110 \u00a78.8.3",
+        "RFC 9110 \u00a78.8.3",
+        "RFC 5789 \u00a72.1",
+        "RFC 9110 \u00a715.3.5",
+        "RFC 9113 \u00a78.8.2"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.6667,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [
+        "1 claim citation(s) were re-attributed to the retrieved source that actually supports them"
+      ],
+      "timing": {
+        "embed_ms": 45.656,
+        "dense_ms": 1.842,
+        "bm25_ms": 2.349,
+        "fuse_ms": 0.111,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.211,
+        "total_ms": 21378.446,
+        "generation_ms": 21320.819
+      },
+      "sentences": [
+        {
+          "sentence": "The 'ETag' field in a response provides the current entity tag for the selected representation, as determined at the conclusion of handling the request [S2].",
+          "labels": [
+            "S2"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q005",
+      "category": "direct_lookup",
+      "query": "What does the Retry-After header field indicate?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The Retry-After header field indicates how long the user agent should wait before making a follow-up request [S1].",
+      "citations": [
+        "RFC 9110 \u00a710.2.3"
+      ],
+      "gold": [
+        "rfc9110 \u00a710.2.3"
+      ],
+      "retrieved": [
+        "RFC 9110 \u00a710.2.3",
+        "RFC 9110 \u00a715.6.4",
+        "RFC 9110 \u00a715.5.14",
+        "RFC 6585 \u00a74",
+        "RFC 9110 \u00a72.4"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.6667,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.9231,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 29.195,
+        "dense_ms": 1.504,
+        "bm25_ms": 5.181,
+        "fuse_ms": 0.095,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 2.031,
+        "total_ms": 17439.3,
+        "generation_ms": 17397.662
+      },
+      "sentences": [
+        {
+          "sentence": "The Retry-After header field indicates how long the user agent should wait before making a follow-up request [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.9231,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q006",
+      "category": "direct_lookup",
+      "query": "What is the PATCH method used for?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The PATCH method requests that a set of changes described in the request entity be applied to the resource identified by the Request-URI [S1].",
+      "citations": [
+        "RFC 5789 \u00a72"
+      ],
+      "gold": [
+        "rfc5789 \u00a72"
+      ],
+      "retrieved": [
+        "RFC 5789 \u00a72",
+        "RFC 5789 \u00a72",
+        "RFC 5789 \u00a72",
+        "RFC 5789 \u00a71",
+        "RFC 7396 (Abstract)"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.6667,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.9091,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 121.821,
+        "dense_ms": 1.168,
+        "bm25_ms": 9.552,
+        "fuse_ms": 0.115,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 3.647,
+        "total_ms": 19940.994,
+        "generation_ms": 19801.655
+      },
+      "sentences": [
+        {
+          "sentence": "The PATCH method requests that a set of changes described in the request entity be applied to the resource identified by the Request-URI [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.9091,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q007",
+      "category": "direct_lookup",
+      "query": "What is a JWT?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "A JSON Web Token (JWT) is a compact, URL-safe means of representing claims to be transferred between two parties [S1][S4].",
+      "citations": [
+        "RFC 7519 \u00a71",
+        "RFC 7519 (Abstract)"
+      ],
+      "gold": [
+        "rfc7519 \u00a71"
+      ],
+      "retrieved": [
+        "RFC 7519 \u00a71",
+        "RFC 7519 \u00a73",
+        "RFC 7519 \u00a73",
+        "RFC 7519 (Abstract)",
+        "RFC 7519 \u00a76"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 2,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 57.01,
+        "dense_ms": 0.78,
+        "bm25_ms": 3.359,
+        "fuse_ms": 0.073,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.368,
+        "total_ms": 9375.833,
+        "generation_ms": 9306.72
+      },
+      "sentences": [
+        {
+          "sentence": "A JSON Web Token (JWT) is a compact, URL-safe means of representing claims to be transferred between two parties [S1][S4].",
+          "labels": [
+            "S1",
+            "S4"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q008",
+      "category": "direct_lookup",
+      "query": "What does the Cache-Control no-store directive require?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The Cache-Control no-store directive requires a cache to NOT store any part of either the immediate request or the response [S1][S2][S3][S4][S5].",
+      "citations": [
+        "RFC 9111 \u00a75.2.1.5",
+        "RFC 7234 \u00a75.2.1.5",
+        "RFC 9111 \u00a76",
+        "RFC 9111 \u00a75.2.2.5",
+        "RFC 7234 \u00a75.2.2.3"
+      ],
+      "gold": [
+        "rfc9111 \u00a75.2.1.5",
+        "rfc9111 \u00a75.2.2.5"
+      ],
+      "retrieved": [
+        "RFC 9111 \u00a75.2.1.5",
+        "RFC 7234 \u00a75.2.1.5",
+        "RFC 9111 \u00a76",
+        "RFC 9111 \u00a75.2.2.5",
+        "RFC 7234 \u00a75.2.2.3"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.6667,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 5,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.9167,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 36.6,
+        "dense_ms": 0.428,
+        "bm25_ms": 5.86,
+        "fuse_ms": 0.107,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 0.317,
+        "total_ms": 13824.248,
+        "generation_ms": 13769.915
+      },
+      "sentences": [
+        {
+          "sentence": "The Cache-Control no-store directive requires a cache to NOT store any part of either the immediate request or the response [S1][S2][S3][S4][S5].",
+          "labels": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.9167,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q009",
+      "category": "direct_lookup",
+      "query": "What is the 503 status code for?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The 503 status code indicates that the server is currently unable to handle the request due to a temporary overload or scheduled maintenance, which will likely be alleviated after some delay [S1].",
+      "citations": [
+        "RFC 9110 \u00a715.6.4"
+      ],
+      "gold": [
+        "rfc9110 \u00a715.6.4"
+      ],
+      "retrieved": [
+        "RFC 9110 \u00a715.6.4",
+        "RFC 9110 \u00a715",
+        "RFC 9110 \u00a716.2.2",
+        "RFC 9457 \u00a73.1.2",
+        "RFC 9110 \u00a715.5.14"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.6667,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 45.38,
+        "dense_ms": 2.42,
+        "bm25_ms": 2.97,
+        "fuse_ms": 0.211,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 2.206,
+        "total_ms": 42537.899,
+        "generation_ms": 42477.069
+      },
+      "sentences": [
+        {
+          "sentence": "The 503 status code indicates that the server is currently unable to handle the request due to a temporary overload or scheduled maintenance, which will likely be alleviated after some delay [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q010",
+      "category": "direct_lookup",
+      "query": "What does the WebSocket protocol provide?",
+      "answerable": true,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [
+        "rfc6455 \u00a71.1"
+      ],
+      "retrieved": [
+        "RFC 6455 \u00a712",
+        "RFC 6455 (Abstract)",
+        "RFC 6455 \u00a710.6",
+        "RFC 6455 \u00a71.7",
+        "RFC 6455 \u00a71.1"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "2 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 168.454,
+        "dense_ms": 0.891,
+        "bm25_ms": 3.356,
+        "fuse_ms": 0.081,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.156,
+        "total_ms": 27654.64,
+        "generation_ms": 27472.424
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q011",
+      "category": "direct_lookup",
+      "query": "What is the Authorization Code grant in OAuth 2.0?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The Authorization Code grant in OAuth 2.0 is used to obtain limited access to an HTTP service, either on behalf of a resource owner or by allowing the third-party application to obtain access on its own behalf [S4].",
+      "citations": [
+        "RFC 6749 (Abstract)"
+      ],
+      "gold": [
+        "rfc6749 \u00a74.1"
+      ],
+      "retrieved": [
+        "RFC 8252 \u00a78.2",
+        "RFC 7636 (Abstract)",
+        "RFC 7636 \u00a71",
+        "RFC 6749 (Abstract)",
+        "RFC 7636 \u00a71"
+      ],
+      "evidence_retrieved": false,
+      "keyword_recall": 0.3333,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.8333,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 62.588,
+        "dense_ms": 1.286,
+        "bm25_ms": 9.218,
+        "fuse_ms": 0.087,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.337,
+        "total_ms": 24657.204,
+        "generation_ms": 24579.57
+      },
+      "sentences": [
+        {
+          "sentence": "The Authorization Code grant in OAuth 2.0 is used to obtain limited access to an HTTP service, either on behalf of a resource owner or by allowing the third-party application to obtain access on its own behalf [S4].",
+          "labels": [
+            "S4"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.8333,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q012",
+      "category": "direct_lookup",
+      "query": "What does the 301 status code mean?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The 301 (Moved Permanently) status code indicates that the target resource has been assigned a new permanent URI and any future references to this resource ought to use one of the enclosed URIs [S5].",
+      "citations": [
+        "RFC 9110 \u00a715.4.2"
+      ],
+      "gold": [
+        "rfc9110 \u00a715.4.2"
+      ],
+      "retrieved": [
+        "RFC 9110 \u00a715.4",
+        "RFC 9110 \u00a715.4",
+        "RFC 9110 \u00a715.1",
+        "RFC 9110 \u00a715",
+        "RFC 9110 \u00a715.4.2"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.6667,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [
+        "1 claim citation(s) were re-attributed to the retrieved source that actually supports them"
+      ],
+      "timing": {
+        "embed_ms": 41.576,
+        "dense_ms": 1.413,
+        "bm25_ms": 4.043,
+        "fuse_ms": 0.123,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.46,
+        "total_ms": 14029.179,
+        "generation_ms": 13922.801
+      },
+      "sentences": [
+        {
+          "sentence": "The 301 (Moved Permanently) status code indicates that the target resource has been assigned a new permanent URI and any future references to this resource ought to use one of the enclosed URIs [S5].",
+          "labels": [
+            "S5"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q013",
+      "category": "direct_lookup",
+      "query": "What is the purpose of the Problem Details format for HTTP APIs?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The purpose of the Problem Details format for HTTP APIs is to provide machine-readable details of errors in HTTP response content to avoid the need to define new error response formats for HTTP APIs [S1][S2]. Problem details can be used with any HTTP status code, but they most naturally fit the semantics of 4xx and 5xx responses [S4]. This specification aims to define common error formats for applications that need one so that they aren't required to define their own or, worse, tempted to redefine the semantics of existing HTTP status codes [S4].",
+      "citations": [
+        "RFC 9457 \u00a74",
+        "RFC 9457 (Abstract)",
+        "RFC 9457 \u00a71"
+      ],
+      "gold": [
+        "rfc9457 \u00a71"
+      ],
+      "retrieved": [
+        "RFC 9457 \u00a74",
+        "RFC 9457 (Abstract)",
+        "RFC 9457 \u00a71",
+        "RFC 9457 \u00a71",
+        "RFC 9457 \u00a7Appendix C"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.6667,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 3,
+      "n_assertive_sentences": 3,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.9556,
+      "supported_sentence_rate": 1.0,
+      "warnings": [
+        "2 claim citation(s) were re-attributed to the retrieved source that actually supports them"
+      ],
+      "timing": {
+        "embed_ms": 44.92,
+        "dense_ms": 3.273,
+        "bm25_ms": 5.247,
+        "fuse_ms": 0.122,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.983,
+        "total_ms": 98633.102,
+        "generation_ms": 98536.08
+      },
+      "sentences": [
+        {
+          "sentence": "The purpose of the Problem Details format for HTTP APIs is to provide machine-readable details of errors in HTTP response content to avoid the need to define new error response formats for HTTP APIs [S1][S2].",
+          "labels": [
+            "S1",
+            "S2"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.8667,
+          "supported": true
+        },
+        {
+          "sentence": "Problem details can be used with any HTTP status code, but they most naturally fit the semantics of 4xx and 5xx responses [S4].",
+          "labels": [
+            "S4"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        },
+        {
+          "sentence": "This specification aims to define common error formats for applications that need one so that they aren't required to define their own or, worse, tempted to redefine the semantics of existing HTTP status codes [S4].",
+          "labels": [
+            "S4"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q014",
+      "category": "direct_lookup",
+      "query": "What does HSTS protect against?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "HSTS protects against various active attacks [S2].",
+      "citations": [
+        "RFC 6797 \u00a711.3"
+      ],
+      "gold": [
+        "rfc6797 \u00a72.2",
+        "rfc6797 \u00a72.3"
+      ],
+      "retrieved": [
+        "RFC 6797 \u00a72.3.2.2",
+        "RFC 6797 \u00a711.3",
+        "RFC 6797 \u00a712.2",
+        "RFC 6797 \u00a712.3",
+        "RFC 6797 \u00a72.3.2.1"
+      ],
+      "evidence_retrieved": false,
+      "keyword_recall": 0.3333,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [
+        "1 claim citation(s) were re-attributed to the retrieved source that actually supports them"
+      ],
+      "timing": {
+        "embed_ms": 182.398,
+        "dense_ms": 4.49,
+        "bm25_ms": 5.5,
+        "fuse_ms": 1.329,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 11.805,
+        "total_ms": 10112.108,
+        "generation_ms": 9899.074
+      },
+      "sentences": [
+        {
+          "sentence": "HSTS protects against various active attacks [S2].",
+          "labels": [
+            "S2"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q015",
+      "category": "direct_lookup",
+      "query": "Which header field does a server use to challenge a client for authentication?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "A server generates a 401 (Unauthorized) response and sends a WWW-Authenticate header field containing at least one challenge [S1].",
+      "citations": [
+        "RFC 9110 \u00a711.6.1"
+      ],
+      "gold": [
+        "rfc9110 \u00a711.6.1"
+      ],
+      "retrieved": [
+        "RFC 9110 \u00a711.6.1",
+        "RFC 9110 \u00a711.3",
+        "RFC 9110 \u00a711.6.2",
+        "RFC 9110 \u00a711.4",
+        "RFC 6750 \u00a72.1"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 34.033,
+        "dense_ms": 1.603,
+        "bm25_ms": 6.119,
+        "fuse_ms": 0.205,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.843,
+        "total_ms": 33902.693,
+        "generation_ms": 33841.901
+      },
+      "sentences": [
+        {
+          "sentence": "A server generates a 401 (Unauthorized) response and sends a WWW-Authenticate header field containing at least one challenge [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q020",
+      "category": "exact_term",
+      "query": "code_challenge_method S256",
+      "answerable": true,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [
+        "rfc7636 \u00a74.3"
+      ],
+      "retrieved": [
+        "RFC 7636 \u00a7Appendix B",
+        "RFC 7636 \u00a74.3",
+        "RFC 7636 \u00a7Appendix B",
+        "RFC 7636 \u00a77.2",
+        "RFC 7636 \u00a74.6"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 53.01,
+        "dense_ms": 1.552,
+        "bm25_ms": 8.068,
+        "fuse_ms": 0.099,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.852,
+        "total_ms": 16733.909,
+        "generation_ms": 16660.538
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q021",
+      "category": "exact_term",
+      "query": "HttpOnly attribute Set-Cookie",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The HttpOnly attribute limits the scope of the cookie to HTTP requests [S1].",
+      "citations": [
+        "RFC 6265 \u00a74.1.2.6"
+      ],
+      "gold": [
+        "rfc6265 \u00a74.1.2.6",
+        "rfc6265 \u00a75.2.6"
+      ],
+      "retrieved": [
+        "RFC 6265 \u00a74.1.2.6",
+        "RFC 6265 \u00a75.2.6",
+        "RFC 6265 \u00a75.3",
+        "RFC 6265 \u00a74.2.2",
+        "RFC 6265 \u00a74.1.1"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.3333,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 0.5,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 26.31,
+        "dense_ms": 0.994,
+        "bm25_ms": 11.831,
+        "fuse_ms": 0.705,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 3.374,
+        "total_ms": 64534.065,
+        "generation_ms": 64473.333
+      },
+      "sentences": [
+        {
+          "sentence": "The HttpOnly attribute limits the scope of the cookie to HTTP requests [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q022",
+      "category": "exact_term",
+      "query": "s-maxage directive",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The s-maxage response directive indicates that, for a shared cache, the maximum age specified by this directive overrides the maximum age specified by either the max-age directive or the Expires header field [S1][S2]. This directive uses the token form of the argument syntax: e.g., 's-maxage=10' not 's-maxage=\"10\"' [S1][S2].",
+      "citations": [
+        "RFC 7234 \u00a75.2.2.9",
+        "RFC 9111 \u00a75.2.2.10"
+      ],
+      "gold": [
+        "rfc9111 \u00a75.2.2.10"
+      ],
+      "retrieved": [
+        "RFC 7234 \u00a75.2.2.9",
+        "RFC 9111 \u00a75.2.2.10",
+        "RFC 7234 \u00a73.2",
+        "RFC 9111 \u00a73",
+        "RFC 9111 \u00a78.2"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 2,
+      "n_assertive_sentences": 2,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 1441.002,
+        "dense_ms": 4.838,
+        "bm25_ms": 41.495,
+        "fuse_ms": 0.174,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 23.505,
+        "total_ms": 67306.335,
+        "generation_ms": 65755.234
+      },
+      "sentences": [
+        {
+          "sentence": "The s-maxage response directive indicates that, for a shared cache, the maximum age specified by this directive overrides the maximum age specified by either the max-age directive or the Expires header field [S1][S2].",
+          "labels": [
+            "S1",
+            "S2"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        },
+        {
+          "sentence": "This directive uses the token form of the argument syntax: e.g., 's-maxage=10' not 's-maxage=\"10\"' [S1][S2].",
+          "labels": [
+            "S1",
+            "S2"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q023",
+      "category": "exact_term",
+      "query": "jti claim",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The 'jti' (JWT ID) claim provides a unique identifier for the JWT [S1].",
+      "citations": [
+        "RFC 7519 \u00a74.1.7"
+      ],
+      "gold": [
+        "rfc7519 \u00a74.1.7"
+      ],
+      "retrieved": [
+        "RFC 7519 \u00a74.1.7",
+        "RFC 7519 \u00a73",
+        "RFC 7519 \u00a74",
+        "RFC 7519 \u00a74.1.6",
+        "RFC 7519 \u00a74.1.2"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 93.013,
+        "dense_ms": 1.45,
+        "bm25_ms": 22.494,
+        "fuse_ms": 0.102,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.711,
+        "total_ms": 10734.798,
+        "generation_ms": 10612.511
+      },
+      "sentences": [
+        {
+          "sentence": "The 'jti' (JWT ID) claim provides a unique identifier for the JWT [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q024",
+      "category": "exact_term",
+      "query": "Accept-Patch header",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The Accept-Patch header is introduced in RFC 5789 \u00a73.1 to specify the patch document formats accepted by the server [S1].",
+      "citations": [
+        "RFC 5789 \u00a73.1"
+      ],
+      "gold": [
+        "rfc5789 \u00a73.1"
+      ],
+      "retrieved": [
+        "RFC 5789 \u00a73.1",
+        "RFC 5789 \u00a74.1",
+        "RFC 5789 \u00a73",
+        "RFC 9110 \u00a712.3",
+        "RFC 5789 \u00a73.2"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.6667,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 67.685,
+        "dense_ms": 1.492,
+        "bm25_ms": 7.484,
+        "fuse_ms": 0.201,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 3.67,
+        "total_ms": 15005.283,
+        "generation_ms": 14918.128
+      },
+      "sentences": [
+        {
+          "sentence": "The Accept-Patch header is introduced in RFC 5789 \u00a73.1 to specify the patch document formats accepted by the server [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q025",
+      "category": "exact_term",
+      "query": "only-if-cached",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The 'only-if-cached' request directive indicates that the client only wishes to obtain a stored response [S1][S2]. If a cache receives a request that can be satisfied by reusing a stored 200 (OK) or 206 (Partial Content) response, the cache SHOULD evaluate any applicable conditional header field preconditions received in that request with respect to the corresponding validators contained within the stored response [S3][S4].",
+      "citations": [
+        "RFC 9111 \u00a75.2.1.7",
+        "RFC 7234 \u00a75.2.1.7",
+        "RFC 7234 \u00a74.3.2",
+        "RFC 9111 \u00a74.3.2"
+      ],
+      "gold": [
+        "rfc9111 \u00a75.2.1.7"
+      ],
+      "retrieved": [
+        "RFC 9111 \u00a75.2.1.7",
+        "RFC 7234 \u00a75.2.1.7",
+        "RFC 7234 \u00a74.3.2",
+        "RFC 9111 \u00a74.3.2",
+        "RFC 9111 \u00a78.2"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.6667,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 4,
+      "n_assertive_sentences": 2,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 43.05,
+        "dense_ms": 1.911,
+        "bm25_ms": 2.819,
+        "fuse_ms": 0.177,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.339,
+        "total_ms": 65071.658,
+        "generation_ms": 64951.581
+      },
+      "sentences": [
+        {
+          "sentence": "The 'only-if-cached' request directive indicates that the client only wishes to obtain a stored response [S1][S2].",
+          "labels": [
+            "S1",
+            "S2"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        },
+        {
+          "sentence": "If a cache receives a request that can be satisfied by reusing a stored 200 (OK) or 206 (Partial Content) response, the cache SHOULD evaluate any applicable conditional header field preconditions received in that request with respect to the corresponding validators contained within the stored response [S3][S4].",
+          "labels": [
+            "S3",
+            "S4"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q026",
+      "category": "exact_term",
+      "query": "nbf claim JWT",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The 'nbf' (not before) claim identifies the time before which the JWT MUST NOT be accepted for processing [S1].",
+      "citations": [
+        "RFC 7519 \u00a74.1.5"
+      ],
+      "gold": [
+        "rfc7519 \u00a74.1.5"
+      ],
+      "retrieved": [
+        "RFC 7519 \u00a74.1.5",
+        "RFC 7519 \u00a73",
+        "RFC 7519 \u00a74",
+        "RFC 7519 \u00a73",
+        "RFC 7519 \u00a71"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.6667,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 66.051,
+        "dense_ms": 4.117,
+        "bm25_ms": 3.193,
+        "fuse_ms": 0.113,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 2.087,
+        "total_ms": 12010.528,
+        "generation_ms": 11930.596
+      },
+      "sentences": [
+        {
+          "sentence": "The 'nbf' (not before) claim identifies the time before which the JWT MUST NOT be accepted for processing [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q027",
+      "category": "exact_term",
+      "query": "unreserved characters URI",
+      "answerable": true,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE The answer could not be produced in a verifiable form, so no claim is reported.",
+      "citations": [],
+      "gold": [
+        "rfc3986 \u00a72.3"
+      ],
+      "retrieved": [
+        "RFC 3986 \u00a72.3",
+        "RFC 3986 \u00a72",
+        "RFC 3986 \u00a72.5",
+        "RFC 3986 \u00a7D.2",
+        "RFC 3986 \u00a72.5"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "generator output was not parseable; abstained"
+      ],
+      "timing": {
+        "embed_ms": 86.269,
+        "dense_ms": 3.745,
+        "bm25_ms": 2.929,
+        "fuse_ms": 0.204,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.848,
+        "total_ms": 77830.766,
+        "generation_ms": 77669.72
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE The answer could not be produced in a verifiable form, so no claim is reported.",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q028",
+      "category": "exact_term",
+      "query": "error response invalid_grant",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The authorization server responds with an HTTP 400 (Bad Request) status code and includes the 'error' parameter with the value 'invalid_grant' [S1].",
+      "citations": [
+        "RFC 6749 \u00a75.2"
+      ],
+      "gold": [
+        "rfc6749 \u00a75.2"
+      ],
+      "retrieved": [
+        "RFC 6749 \u00a75.2",
+        "RFC 6749 \u00a75.2",
+        "RFC 6749 \u00a78.5",
+        "RFC 6749 \u00a74.2.2.1",
+        "RFC 6749 \u00a74.1.2.1"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.3333,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 59.073,
+        "dense_ms": 0.983,
+        "bm25_ms": 14.473,
+        "fuse_ms": 0.129,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.56,
+        "total_ms": 15782.143,
+        "generation_ms": 15693.916
+      },
+      "sentences": [
+        {
+          "sentence": "The authorization server responds with an HTTP 400 (Bad Request) status code and includes the 'error' parameter with the value 'invalid_grant' [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q029",
+      "category": "exact_term",
+      "query": "HPACK dynamic table",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The HPACK dynamic table is used for encoding and decoding all field blocks on a connection [S1]. Each endpoint has an HPACK encoder context and an HPACK decoder context that are used for encoding and decoding all field blocks on a connection [S1].",
+      "citations": [
+        "RFC 9113 \u00a74.3.1"
+      ],
+      "gold": [
+        "rfc7541 \u00a72.3.2"
+      ],
+      "retrieved": [
+        "RFC 9113 \u00a74.3.1",
+        "RFC 9204 \u00a73",
+        "RFC 7541 \u00a72.3",
+        "RFC 9204 \u00a72.2",
+        "RFC 7541 \u00a77.3"
+      ],
+      "evidence_retrieved": false,
+      "keyword_recall": 0.3333,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 2,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 88.229,
+        "dense_ms": 1.132,
+        "bm25_ms": 5.334,
+        "fuse_ms": 0.171,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 9.605,
+        "total_ms": 11092.419,
+        "generation_ms": 10983.295
+      },
+      "sentences": [
+        {
+          "sentence": "The HPACK dynamic table is used for encoding and decoding all field blocks on a connection [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        },
+        {
+          "sentence": "Each endpoint has an HPACK encoder context and an HPACK decoder context that are used for encoding and decoding all field blocks on a connection [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q040",
+      "category": "numerical",
+      "query": "How long can a URI be before a server should reject it, and what status code applies?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "A 414 (URI Too Long) status code indicates that the server is rejecting the request because the target URI is longer than the server is willing to interpret [S1].",
+      "citations": [
+        "RFC 9110 \u00a715.5.15"
+      ],
+      "gold": [
+        "rfc9110 \u00a715.5.15"
+      ],
+      "retrieved": [
+        "RFC 9110 \u00a715.5.15",
+        "RFC 9110 \u00a77.4",
+        "RFC 9110 \u00a716.2.2",
+        "RFC 6585 \u00a74",
+        "RFC 9110 \u00a79.3.4"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.9286,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 109.187,
+        "dense_ms": 1.728,
+        "bm25_ms": 9.985,
+        "fuse_ms": 0.117,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 3.198,
+        "total_ms": 28703.224,
+        "generation_ms": 28575.353
+      },
+      "sentences": [
+        {
+          "sentence": "A 414 (URI Too Long) status code indicates that the server is rejecting the request because the target URI is longer than the server is willing to interpret [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.9286,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q041",
+      "category": "numerical",
+      "query": "What HTTP status code does a cache return for only-if-cached when nothing is stored?",
+      "answerable": true,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [
+        "rfc9111 \u00a75.2.1.7"
+      ],
+      "retrieved": [
+        "RFC 7234 \u00a75.2.1.7",
+        "RFC 9111 \u00a75.2.1.7",
+        "RFC 7234 \u00a74.3.3",
+        "RFC 9110 \u00a716.2.2",
+        "RFC 9111 \u00a74.3.3"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 16.98,
+        "dense_ms": 0.829,
+        "bm25_ms": 8.295,
+        "fuse_ms": 0.103,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 2.697,
+        "total_ms": 10161.968,
+        "generation_ms": 10121.371
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q042",
+      "category": "numerical",
+      "query": "What status code indicates the request header fields are too large?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The 431 status code indicates that the server is unwilling to process the request because its header fields are too large [S1].",
+      "citations": [
+        "RFC 6585 \u00a75"
+      ],
+      "gold": [
+        "rfc6585 \u00a75"
+      ],
+      "retrieved": [
+        "RFC 6585 \u00a75",
+        "RFC 9110 \u00a715.5.14",
+        "RFC 6585 \u00a77.3",
+        "RFC 9114 \u00a710.5.1",
+        "RFC 9113 \u00a710.5.1"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 90.82,
+        "dense_ms": 1.846,
+        "bm25_ms": 7.132,
+        "fuse_ms": 0.644,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 2.592,
+        "total_ms": 7470.018,
+        "generation_ms": 7361.617
+      },
+      "sentences": [
+        {
+          "sentence": "The 431 status code indicates that the server is unwilling to process the request because its header fields are too large [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q043",
+      "category": "numerical",
+      "query": "What status code is used for network authentication required by a captive portal?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The 511 status code is used for network authentication required by a captive portal [S1][S2].",
+      "citations": [
+        "RFC 6585 \u00a76.1",
+        "RFC 6585 \u00a77.4"
+      ],
+      "gold": [
+        "rfc6585 \u00a76"
+      ],
+      "retrieved": [
+        "RFC 6585 \u00a76.1",
+        "RFC 6585 \u00a77.4",
+        "RFC 6585 \u00a76.1",
+        "RFC 6585 \u00a7Appendix B",
+        "RFC 6585 \u00a76"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 2,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 72.787,
+        "dense_ms": 0.408,
+        "bm25_ms": 7.171,
+        "fuse_ms": 0.18,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 2.052,
+        "total_ms": 11712.392,
+        "generation_ms": 11624.821
+      },
+      "sentences": [
+        {
+          "sentence": "The 511 status code is used for network authentication required by a captive portal [S1][S2].",
+          "labels": [
+            "S1",
+            "S2"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q044",
+      "category": "numerical",
+      "query": "What is the default port for HTTP and for HTTPS?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The default port for HTTP is 80 [S1]. The default port for HTTPS is 443 [S5].",
+      "citations": [
+        "RFC 3986 \u00a73.2.3",
+        "RFC 9110 \u00a74.2.2"
+      ],
+      "gold": [
+        "rfc9110 \u00a74.2.1",
+        "rfc9110 \u00a74.2.2"
+      ],
+      "retrieved": [
+        "RFC 3986 \u00a73.2.3",
+        "RFC 9113 \u00a73",
+        "RFC 9110 \u00a74.3.1",
+        "RFC 9110 \u00a74.2.1",
+        "RFC 9110 \u00a74.2.2"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 0.5,
+      "n_citations": 2,
+      "n_assertive_sentences": 2,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [
+        "1 claim citation(s) were re-attributed to the retrieved source that actually supports them"
+      ],
+      "timing": {
+        "embed_ms": 43.88,
+        "dense_ms": 1.776,
+        "bm25_ms": 1.885,
+        "fuse_ms": 0.112,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.25,
+        "total_ms": 27451.922,
+        "generation_ms": 27391.754
+      },
+      "sentences": [
+        {
+          "sentence": "The default port for HTTP is 80 [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        },
+        {
+          "sentence": "The default port for HTTPS is 443 [S5].",
+          "labels": [
+            "S5"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q045",
+      "category": "numerical",
+      "query": "What status code should a server send when a precondition is required?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "A server should send the 428 Precondition Required status code when a precondition is required [S1].",
+      "citations": [
+        "RFC 6585 \u00a73"
+      ],
+      "gold": [
+        "rfc6585 \u00a73"
+      ],
+      "retrieved": [
+        "RFC 6585 \u00a73",
+        "RFC 9110 \u00a715.5.13",
+        "RFC 6585 \u00a77.1",
+        "RFC 9110 \u00a713.2.1",
+        "RFC 5789 \u00a72.2"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.875,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 81.47,
+        "dense_ms": 0.749,
+        "bm25_ms": 5.149,
+        "fuse_ms": 0.066,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 2.068,
+        "total_ms": 8082.264,
+        "generation_ms": 7990.629
+      },
+      "sentences": [
+        {
+          "sentence": "A server should send the 428 Precondition Required status code when a precondition is required [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.875,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q046",
+      "category": "numerical",
+      "query": "Which status code means the server is refusing because the content is too large?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The 413 (Content Too Large) status code indicates that the server is refusing to process a request because the request content is larger than the server is willing or able to process [S1].",
+      "citations": [
+        "RFC 9110 \u00a715.5.14"
+      ],
+      "gold": [
+        "rfc9110 \u00a715.5.14"
+      ],
+      "retrieved": [
+        "RFC 9110 \u00a715.5.14",
+        "RFC 6585 \u00a75",
+        "RFC 9110 \u00a715.5.15",
+        "RFC 6585 \u00a77.3",
+        "RFC 9110 \u00a715.5.12"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 19.853,
+        "dense_ms": 0.345,
+        "bm25_ms": 6.064,
+        "fuse_ms": 0.162,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 0.204,
+        "total_ms": 10756.485,
+        "generation_ms": 10725.693
+      },
+      "sentences": [
+        {
+          "sentence": "The 413 (Content Too Large) status code indicates that the server is refusing to process a request because the request content is larger than the server is willing or able to process [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q047",
+      "category": "numerical",
+      "query": "What status code does a server return when it does not support the HTTP version used?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "A server returns the 505 (HTTP Version Not Supported) status code when it does not support the HTTP version used [S1].",
+      "citations": [
+        "RFC 9110 \u00a715.6.6"
+      ],
+      "gold": [
+        "rfc9110 \u00a715.6.6"
+      ],
+      "retrieved": [
+        "RFC 9110 \u00a715.6.6",
+        "RFC 9457 \u00a73.1.2",
+        "RFC 9110 \u00a715.6.2",
+        "RFC 9110 \u00a76.2",
+        "RFC 6585 \u00a71"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.9091,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 93.484,
+        "dense_ms": 1.195,
+        "bm25_ms": 5.554,
+        "fuse_ms": 0.239,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 5.429,
+        "total_ms": 8043.458,
+        "generation_ms": 7933.515
+      },
+      "sentences": [
+        {
+          "sentence": "A server returns the 505 (HTTP Version Not Supported) status code when it does not support the HTTP version used [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.9091,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q060",
+      "category": "semantic",
+      "query": "How do I stop a browser from keeping a copy of a sensitive response?",
+      "answerable": true,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [
+        "rfc9111 \u00a75.2.2.5"
+      ],
+      "retrieved": [
+        "RFC 9111 \u00a77.3",
+        "RFC 9112 \u00a7C.2.2",
+        "RFC 6797 \u00a716.2",
+        "RFC 7234 \u00a75.5.1",
+        "RFC 8615 \u00a74.2"
+      ],
+      "evidence_retrieved": false,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "2 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 25.492,
+        "dense_ms": 1.358,
+        "bm25_ms": 8.043,
+        "fuse_ms": 0.134,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 2.937,
+        "total_ms": 22373.894,
+        "generation_ms": 22328.231
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q061",
+      "category": "semantic",
+      "query": "Why is it unsafe to put a session token in the URL?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Issue scoped bearer tokens: Token servers SHOULD issue bearer tokens that contain an audience restriction, scoping their use to the intended relying party or set of relying parties [S1]. Don't pass bearer tokens in page URLs: Bearer tokens SHOULD NOT be passed in page URLs (for example, as query string parameters). Instead, bearer tokens SHOULD be passed in HTTP message headers or message bodies for which confidentiality measures are taken. Browsers, web servers, and other software may not adequately secure URLs in the browser history, web server logs, and other data structures. If bearer tokens are passed in page URLs, attackers might be able to steal them from the history data, logs, or other unsecured locations [S1].",
+      "citations": [
+        "RFC 6750 \u00a75.3"
+      ],
+      "gold": [
+        "rfc9110 \u00a717.9"
+      ],
+      "retrieved": [
+        "RFC 6750 \u00a75.3",
+        "RFC 9110 \u00a79.3.4",
+        "RFC 6265 \u00a78.4",
+        "RFC 9111 \u00a74.4",
+        "RFC 3986 \u00a7D.2"
+      ],
+      "evidence_retrieved": false,
+      "keyword_recall": 0.3333,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 5,
+      "n_assertive_uncited": 3,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 46.507,
+        "dense_ms": 1.281,
+        "bm25_ms": 13.742,
+        "fuse_ms": 0.17,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 3.406,
+        "total_ms": 42120.968,
+        "generation_ms": 42044.676
+      },
+      "sentences": [
+        {
+          "sentence": "Issue scoped bearer tokens: Token servers SHOULD issue bearer tokens that contain an audience restriction, scoping their use to the intended relying party or set of relying parties [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        },
+        {
+          "sentence": "Don't pass bearer tokens in page URLs: Bearer tokens SHOULD NOT be passed in page URLs (for example, as query string parameters).",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        },
+        {
+          "sentence": "Instead, bearer tokens SHOULD be passed in HTTP message headers or message bodies for which confidentiality measures are taken.",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        },
+        {
+          "sentence": "Browsers, web servers, and other software may not adequately secure URLs in the browser history, web server logs, and other data structures.",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        },
+        {
+          "sentence": "If bearer tokens are passed in page URLs, attackers might be able to steal them from the history data, logs, or other unsecured locations [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q062",
+      "category": "semantic",
+      "query": "What stops someone replaying an intercepted authorization code?",
+      "answerable": true,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [
+        "rfc7636 \u00a71",
+        "rfc7636 \u00a74.1"
+      ],
+      "retrieved": [
+        "RFC 7636 \u00a71",
+        "RFC 8252 \u00a78.1",
+        "RFC 7636 \u00a71",
+        "RFC 7636 (Abstract)",
+        "RFC 8252 \u00a78.1"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 73.579,
+        "dense_ms": 0.944,
+        "bm25_ms": 3.586,
+        "fuse_ms": 0.098,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.543,
+        "total_ms": 31305.374,
+        "generation_ms": 31221.036
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q063",
+      "category": "semantic",
+      "query": "How can a server tell a client to slow down?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "A server that is attempting to gracefully shut down a connection SHOULD send an initial GOAWAY frame with the last stream identifier set to 2^31-1 and a NO_ERROR code [S1]. After sending a GOAWAY frame, the sender can discard frames for streams initiated by the receiver with identifiers higher than the identified last stream [S1].",
+      "citations": [
+        "RFC 9113 \u00a76.8"
+      ],
+      "gold": [
+        "rfc6585 \u00a74"
+      ],
+      "retrieved": [
+        "RFC 9113 \u00a76.8",
+        "RFC 9112 \u00a79.6",
+        "RFC 9114 \u00a75.2",
+        "RFC 9112 \u00a79.5",
+        "RFC 9112 \u00a79.6"
+      ],
+      "evidence_retrieved": false,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 2,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 138.134,
+        "dense_ms": 1.923,
+        "bm25_ms": 11.176,
+        "fuse_ms": 0.109,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 3.461,
+        "total_ms": 41473.328,
+        "generation_ms": 41288.134
+      },
+      "sentences": [
+        {
+          "sentence": "A server that is attempting to gracefully shut down a connection SHOULD send an initial GOAWAY frame with the last stream identifier set to 2^31-1 and a NO_ERROR code [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        },
+        {
+          "sentence": "After sending a GOAWAY frame, the sender can discard frames for streams initiated by the receiver with identifiers higher than the identified last stream [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q064",
+      "category": "semantic",
+      "query": "What is the difference between an operation that can be repeated safely and one that cannot?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "An operation that can be repeated safely is one where the intended effect on the server of multiple identical requests with that method is the same as the effect for a single such request [S1]. An operation that cannot be repeated safely is one where the intended effect on the server of multiple identical requests with that method is different from the effect for a single such request [S1].",
+      "citations": [
+        "RFC 9110 \u00a79.2.2"
+      ],
+      "gold": [
+        "rfc9110 \u00a79.2.2"
+      ],
+      "retrieved": [
+        "RFC 9110 \u00a79.2.2",
+        "RFC 9113 \u00a78.7",
+        "RFC 7515 \u00a710.9",
+        "RFC 7518 \u00a78.4",
+        "RFC 9110 \u00a79.2.1"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.5,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 1.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 2,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.8334,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 49.898,
+        "dense_ms": 1.664,
+        "bm25_ms": 8.788,
+        "fuse_ms": 0.091,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 3.92,
+        "total_ms": 28335.919,
+        "generation_ms": 28267.812
+      },
+      "sentences": [
+        {
+          "sentence": "An operation that can be repeated safely is one where the intended effect on the server of multiple identical requests with that method is the same as the effect for a single such request [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.8667,
+          "supported": true
+        },
+        {
+          "sentence": "An operation that cannot be repeated safely is one where the intended effect on the server of multiple identical requests with that method is different from the effect for a single such request [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.8,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q065",
+      "category": "semantic",
+      "query": "How does a client prove it is allowed to access a protected resource without sending a password each time?",
+      "answerable": true,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [
+        "rfc6750 \u00a72.1"
+      ],
+      "retrieved": [
+        "RFC 6749 \u00a71",
+        "RFC 6750 \u00a71.3",
+        "RFC 6749 \u00a71",
+        "RFC 6749 \u00a710.7",
+        "RFC 6750 \u00a71"
+      ],
+      "evidence_retrieved": false,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 79.805,
+        "dense_ms": 1.291,
+        "bm25_ms": 11.997,
+        "fuse_ms": 0.091,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 11.406,
+        "total_ms": 16074.089,
+        "generation_ms": 15960.2
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q066",
+      "category": "semantic",
+      "query": "What should an API return when the client sends syntactically valid JSON that fails business validation?",
+      "answerable": true,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE When the client sends syntactically valid JSON that fails business validation, the API should return a 400 (Bad Request) response.",
+      "citations": [],
+      "gold": [
+        "rfc9110 \u00a715.5.21"
+      ],
+      "retrieved": [
+        "RFC 9457 \u00a73",
+        "RFC 7515 \u00a75.2",
+        "RFC 7515 \u00a710.12",
+        "RFC 6455 \u00a74.1",
+        "RFC 5789 \u00a72.2"
+      ],
+      "evidence_retrieved": false,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 215.268,
+        "dense_ms": 2.196,
+        "bm25_ms": 14.907,
+        "fuse_ms": 0.206,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 5.942,
+        "total_ms": 15520.497,
+        "generation_ms": 15280.392
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE When the client sends syntactically valid JSON that fails business validation, the API should return a 400 (Bad Request) response.",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q067",
+      "category": "semantic",
+      "query": "Why might a cached response be wrong for a different user?",
+      "answerable": true,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [
+        "rfc9111 \u00a74.1"
+      ],
+      "retrieved": [
+        "RFC 7234 \u00a78",
+        "RFC 9110 \u00a79.3.3",
+        "RFC 7617 \u00a7B.3",
+        "RFC 9110 \u00a712.5.5",
+        "RFC 9111 \u00a72"
+      ],
+      "evidence_retrieved": false,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 72.872,
+        "dense_ms": 0.578,
+        "bm25_ms": 9.907,
+        "fuse_ms": 0.132,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 4.206,
+        "total_ms": 7758.772,
+        "generation_ms": 7667.48
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q080",
+      "category": "multi_document",
+      "query": "Compare how HTTP/2 and HTTP/3 compress header fields.",
+      "answerable": true,
+      "abstained": false,
+      "answer": "HTTP/2 uses HPACK to compress header fields [S4]. HTTP/3 uses QPACK to compress header fields [S1][S3].",
+      "citations": [
+        "RFC 9114 \u00a74.2.1",
+        "RFC 9114 \u00a72",
+        "RFC 9113 \u00a78.2"
+      ],
+      "gold": [
+        "rfc7541 \u00a71",
+        "rfc9204 \u00a71"
+      ],
+      "retrieved": [
+        "RFC 9114 \u00a74.2.1",
+        "RFC 9114 \u00a7Appendix A",
+        "RFC 9114 \u00a72",
+        "RFC 9113 \u00a78.2",
+        "RFC 9113 \u00a710.6"
+      ],
+      "evidence_retrieved": false,
+      "keyword_recall": 0.6667,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 3,
+      "n_assertive_sentences": 2,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.9166,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 46.955,
+        "dense_ms": 0.442,
+        "bm25_ms": 13.663,
+        "fuse_ms": 0.166,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 6.621,
+        "total_ms": 8986.472,
+        "generation_ms": 8913.808
+      },
+      "sentences": [
+        {
+          "sentence": "HTTP/2 uses HPACK to compress header fields [S4].",
+          "labels": [
+            "S4"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.8333,
+          "supported": true
+        },
+        {
+          "sentence": "HTTP/3 uses QPACK to compress header fields [S1][S3].",
+          "labels": [
+            "S1",
+            "S3"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q081",
+      "category": "multi_document",
+      "query": "What are the requirement levels MUST and SHOULD, and does capitalisation matter?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The key words 'MUST', 'MUST NOT', 'REQUIRED', 'SHALL', 'SHALL NOT', 'SHOULD', 'SHOULD NOT', 'RECOMMENDED', 'MAY', and 'OPTIONAL' in this document are to be interpreted as described in RFC 2119 [S1].",
+      "citations": [
+        "RFC 8174 \u00a72"
+      ],
+      "gold": [
+        "rfc2119 \u00a71",
+        "rfc2119 \u00a73",
+        "rfc8174 \u00a72"
+      ],
+      "retrieved": [
+        "RFC 8174 \u00a72",
+        "RFC 7519 \u00a71.1",
+        "RFC 2119 (Abstract)",
+        "RFC 2119 (Front Matter)",
+        "RFC 9110 \u00a72.2"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.6667,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 0.3333,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 24.795,
+        "dense_ms": 2.084,
+        "bm25_ms": 3.964,
+        "fuse_ms": 0.183,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.734,
+        "total_ms": 14678.98,
+        "generation_ms": 14640.228
+      },
+      "sentences": [
+        {
+          "sentence": "The key words 'MUST', 'MUST NOT', 'REQUIRED', 'SHALL', 'SHALL NOT', 'SHOULD', 'SHOULD NOT', 'RECOMMENDED', 'MAY', and 'OPTIONAL' in this document are to be interpreted as described in RFC 2119 [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q082",
+      "category": "multi_document",
+      "query": "How do OAuth 2.0 and JWT relate to each other for API authentication?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "The OAuth 2.0 authorization framework enables a third-party application to obtain limited access to an HTTP service, either on behalf of a resource owner by orchestrating an approval interaction between the resource owner and the HTTP service, or by allowing the third-party application to obtain access on its own behalf [S3].",
+      "citations": [
+        "RFC 6749 (Abstract)"
+      ],
+      "gold": [
+        "rfc6749 \u00a71.4",
+        "rfc6750 \u00a72",
+        "rfc7519 \u00a71"
+      ],
+      "retrieved": [
+        "RFC 6749 \u00a71",
+        "RFC 6750 \u00a71",
+        "RFC 6749 (Abstract)",
+        "RFC 7519 \u00a71",
+        "RFC 8252 (Abstract)"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 88.16,
+        "dense_ms": 0.829,
+        "bm25_ms": 2.94,
+        "fuse_ms": 0.234,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.121,
+        "total_ms": 14450.257,
+        "generation_ms": 14347.265
+      },
+      "sentences": [
+        {
+          "sentence": "The OAuth 2.0 authorization framework enables a third-party application to obtain limited access to an HTTP service, either on behalf of a resource owner by orchestrating an approval interaction between the resource owner and the HTTP service, or by allowing the third-party application to obtain access on its own behalf [S3].",
+          "labels": [
+            "S3"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q083",
+      "category": "multi_document",
+      "query": "Which caching rules changed between RFC 7234 and RFC 9111?",
+      "answerable": true,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [
+        "rfc7234 \u00a71",
+        "rfc9111 \u00a71"
+      ],
+      "retrieved": [
+        "RFC 9111 (Front Matter)",
+        "RFC 9111 \u00a7Appendix B",
+        "RFC 9111 \u00a71",
+        "RFC 9111 \u00a7Appendix B",
+        "RFC 9111 (Abstract)"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 20.83,
+        "dense_ms": 0.94,
+        "bm25_ms": 4.728,
+        "fuse_ms": 0.159,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 0.502,
+        "total_ms": 9672.578,
+        "generation_ms": 9640.308
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q084",
+      "category": "multi_document",
+      "query": "What security protections apply to cookies and to bearer tokens in transit?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Cookies should not contain sensitive data like bearer tokens [S1]. Bearer tokens should not be stored in cookies that can be sent in the clear [S1].",
+      "citations": [
+        "RFC 6750 \u00a75.3"
+      ],
+      "gold": [
+        "rfc6265 \u00a78.3",
+        "rfc6750 \u00a75.3"
+      ],
+      "retrieved": [
+        "RFC 6750 \u00a75.3",
+        "RFC 6750 \u00a75.2",
+        "RFC 6750 (Abstract)",
+        "RFC 6750 \u00a71.2",
+        "RFC 6750 \u00a71"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.3333,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 0.5,
+      "n_citations": 1,
+      "n_assertive_sentences": 2,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.7778,
+      "supported_sentence_rate": 0.5,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 34.559,
+        "dense_ms": 1.614,
+        "bm25_ms": 2.501,
+        "fuse_ms": 0.139,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 0.901,
+        "total_ms": 9924.456,
+        "generation_ms": 9879.855
+      },
+      "sentences": [
+        {
+          "sentence": "Cookies should not contain sensitive data like bearer tokens [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.5556,
+          "supported": false
+        },
+        {
+          "sentence": "Bearer tokens should not be stored in cookies that can be sent in the clear [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q085",
+      "category": "multi_document",
+      "query": "How do URI percent-encoding rules interact with the well-known URI path prefix?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "URI percent-encoding rules may result in variances among otherwise identical URIs due to the presence of percent-encoded octets [S1]. Well-known URI path prefixes (/.well-known/) are reserved in selected Uniform Resource Identifier (URI) schemes [S2].",
+      "citations": [
+        "RFC 3986 \u00a76.2.2.2",
+        "RFC 8615 (Abstract)"
+      ],
+      "gold": [
+        "rfc3986 \u00a72.1",
+        "rfc8615 \u00a73"
+      ],
+      "retrieved": [
+        "RFC 3986 \u00a76.2.2.2",
+        "RFC 8615 (Abstract)",
+        "RFC 3986 \u00a73.2.2",
+        "RFC 8615 \u00a71",
+        "RFC 3986 \u00a72.4"
+      ],
+      "evidence_retrieved": false,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 2,
+      "n_assertive_sentences": 2,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.8461,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 34.094,
+        "dense_ms": 1.512,
+        "bm25_ms": 2.923,
+        "fuse_ms": 0.138,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.768,
+        "total_ms": 11329.322,
+        "generation_ms": 11285.152
+      },
+      "sentences": [
+        {
+          "sentence": "URI percent-encoding rules may result in variances among otherwise identical URIs due to the presence of percent-encoded octets [S1].",
+          "labels": [
+            "S1"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.6923,
+          "supported": true
+        },
+        {
+          "sentence": "Well-known URI path prefixes (/.well-known/) are reserved in selected Uniform Resource Identifier (URI) schemes [S2].",
+          "labels": [
+            "S2"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q100",
+      "category": "multi_hop",
+      "query": "If a resource returns 429, what header should the client honour and what does that header allow as a value?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "A 429 status code indicates rate limiting. It allows a Retry-After header indicating how long to wait [S3].",
+      "citations": [
+        "RFC 6585 \u00a74"
+      ],
+      "gold": [
+        "rfc6585 \u00a74",
+        "rfc9110 \u00a710.2.3"
+      ],
+      "retrieved": [
+        "RFC 9110 \u00a715.4.4",
+        "RFC 6585 \u00a77.2",
+        "RFC 6585 \u00a74",
+        "RFC 6455 \u00a74.1",
+        "RFC 9110 \u00a76.4.2"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.5,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 0.5,
+      "n_citations": 1,
+      "n_assertive_sentences": 2,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 66.629,
+        "dense_ms": 1.66,
+        "bm25_ms": 3.057,
+        "fuse_ms": 0.161,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.586,
+        "total_ms": 8650.664,
+        "generation_ms": 8573.503
+      },
+      "sentences": [
+        {
+          "sentence": "A 429 status code indicates rate limiting.",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        },
+        {
+          "sentence": "It allows a Retry-After header indicating how long to wait [S3].",
+          "labels": [
+            "S3"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q101",
+      "category": "multi_hop",
+      "query": "Which JWT claim bounds a token's lifetime, and what data type does its value use?",
+      "answerable": true,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [
+        "rfc7519 \u00a72",
+        "rfc7519 \u00a74.1.4"
+      ],
+      "retrieved": [
+        "RFC 7519 \u00a7Appendix C",
+        "RFC 7519 \u00a73",
+        "RFC 7519 \u00a73",
+        "RFC 7519 \u00a72",
+        "RFC 7519 \u00a74.1.7"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "2 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 35.659,
+        "dense_ms": 1.042,
+        "bm25_ms": 3.282,
+        "fuse_ms": 0.103,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 2.279,
+        "total_ms": 10005.731,
+        "generation_ms": 9957.109
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q102",
+      "category": "multi_hop",
+      "query": "For the PKCE S256 method, what transformation is applied and what encoding is used for the result?",
+      "answerable": true,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [
+        "rfc7636 \u00a73",
+        "rfc7636 \u00a74.2"
+      ],
+      "retrieved": [
+        "RFC 7636 \u00a77.2",
+        "RFC 7636 \u00a74.2",
+        "RFC 7636 \u00a7Appendix B",
+        "RFC 7636 \u00a74.4.1",
+        "RFC 7636 \u00a7Appendix B"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 23.331,
+        "dense_ms": 0.325,
+        "bm25_ms": 3.538,
+        "fuse_ms": 0.101,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.224,
+        "total_ms": 10198.913,
+        "generation_ms": 10165.039
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q103",
+      "category": "multi_hop",
+      "query": "Which status code applies when a cache has no stored response for only-if-cached, and is that code a client or server error?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "A 304 (Not Modified) response status code indicates that the stored response can be updated and reused [S4]. However, if a cache receives a 5xx (Server Error) response while attempting to validate a response, it can either forward this response to the requesting client or act as if the server failed to respond. In the latter case, the cache MAY send a previously stored response (see Section 4.2.4) [S3][S4].",
+      "citations": [
+        "RFC 7234 \u00a74.3.3",
+        "RFC 9111 \u00a74.3.3"
+      ],
+      "gold": [
+        "rfc9110 \u00a715.6",
+        "rfc9110 \u00a715.6.5",
+        "rfc9111 \u00a75.2.1.7"
+      ],
+      "retrieved": [
+        "RFC 7234 \u00a75.2.1.7",
+        "RFC 9111 \u00a75.2.1.7",
+        "RFC 7234 \u00a74.3.3",
+        "RFC 9111 \u00a74.3.3",
+        "RFC 9110 \u00a716.2.2"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 0.3333,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": false,
+      "citation_completeness": 0.0,
+      "n_citations": 2,
+      "n_assertive_sentences": 3,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [
+        "1 claim citation(s) were re-attributed to the retrieved source that actually supports them"
+      ],
+      "timing": {
+        "embed_ms": 105.739,
+        "dense_ms": 1.34,
+        "bm25_ms": 3.493,
+        "fuse_ms": 0.106,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 0.757,
+        "total_ms": 16743.146,
+        "generation_ms": 16625.303
+      },
+      "sentences": [
+        {
+          "sentence": "A 304 (Not Modified) response status code indicates that the stored response can be updated and reused [S4].",
+          "labels": [
+            "S4"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        },
+        {
+          "sentence": "However, if a cache receives a 5xx (Server Error) response while attempting to validate a response, it can either forward this response to the requesting client or act as if the server failed to respond.",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        },
+        {
+          "sentence": "In the latter case, the cache MAY send a previously stored response (see Section 4.2.4) [S3][S4].",
+          "labels": [
+            "S3",
+            "S4"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q104",
+      "category": "multi_hop",
+      "query": "Which OAuth grant type does RFC 8252 recommend for native apps, and what additional protection must accompany it?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "RFC 8252 recommends the authorization code grant flow for native apps [S2]. Additional protection required for the authorization code grant flow includes supporting PKCE [RFC7636] [S3].",
+      "citations": [
+        "RFC 8252 \u00a78.2",
+        "RFC 8252 \u00a76"
+      ],
+      "gold": [
+        "rfc8252 \u00a76",
+        "rfc8252 \u00a78.1"
+      ],
+      "retrieved": [
+        "RFC 8252 \u00a7Appendix A",
+        "RFC 8252 \u00a78.2",
+        "RFC 8252 \u00a76",
+        "RFC 8252 \u00a73",
+        "RFC 8252 \u00a74"
+      ],
+      "evidence_retrieved": true,
+      "keyword_recall": 1.0,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": true,
+      "citation_completeness": 0.5,
+      "n_citations": 2,
+      "n_assertive_sentences": 2,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.7728,
+      "supported_sentence_rate": 0.5,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 24.777,
+        "dense_ms": 0.666,
+        "bm25_ms": 5.308,
+        "fuse_ms": 0.144,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.636,
+        "total_ms": 11920.321,
+        "generation_ms": 11883.207
+      },
+      "sentences": [
+        {
+          "sentence": "RFC 8252 recommends the authorization code grant flow for native apps [S2].",
+          "labels": [
+            "S2"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        },
+        {
+          "sentence": "Additional protection required for the authorization code grant flow includes supporting PKCE [RFC7636] [S3].",
+          "labels": [
+            "S3"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.5455,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q120",
+      "category": "ambiguous",
+      "query": "What is the maximum size?",
+      "answerable": false,
+      "abstained": false,
+      "answer": "The maximum size is determined by the SETTINGS_HEADER_TABLE_SIZE setting [S1][S3].",
+      "citations": [
+        "RFC 7541 \u00a74.2"
+      ],
+      "gold": [],
+      "retrieved": [
+        "RFC 7541 \u00a74.2",
+        "RFC 9113 \u00a76.5.2",
+        "RFC 7541 \u00a74.2",
+        "RFC 7541 \u00a76.3",
+        "RFC 9114 \u00a74.2.2"
+      ],
+      "evidence_retrieved": null,
+      "keyword_recall": null,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": null,
+      "citation_completeness": null,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 61.01,
+        "dense_ms": 2.611,
+        "bm25_ms": 5.381,
+        "fuse_ms": 0.235,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 4.515,
+        "total_ms": 8231.884,
+        "generation_ms": 8154.738
+      },
+      "sentences": [
+        {
+          "sentence": "The maximum size is determined by the SETTINGS_HEADER_TABLE_SIZE setting [S1][S3].",
+          "labels": [
+            "S1",
+            "S3"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q121",
+      "category": "ambiguous",
+      "query": "Is it secure?",
+      "answerable": false,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE What specific aspect of security is being asked about?",
+      "citations": [],
+      "gold": [],
+      "retrieved": [
+        "RFC 6265 \u00a74.1.2.5",
+        "RFC 9116 \u00a75.7",
+        "RFC 9110 \u00a717",
+        "RFC 6797 \u00a72.3.1.1",
+        "RFC 6238 \u00a75.1"
+      ],
+      "evidence_retrieved": null,
+      "keyword_recall": null,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": null,
+      "citation_completeness": null,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 68.299,
+        "dense_ms": 1.196,
+        "bm25_ms": 0.376,
+        "fuse_ms": 0.146,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 12.876,
+        "total_ms": 4383.638,
+        "generation_ms": 4299.903
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE What specific aspect of security is being asked about?",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q122",
+      "category": "ambiguous",
+      "query": "What does the spec say about tokens?",
+      "answerable": false,
+      "abstained": false,
+      "answer": "A token is a short textual identifier that does not include whitespace or delimiters [S5].",
+      "citations": [
+        "RFC 9110 \u00a75.6.2"
+      ],
+      "gold": [],
+      "retrieved": [
+        "RFC 6750 \u00a75.2",
+        "RFC 6750 \u00a71.2",
+        "RFC 8174 \u00a71",
+        "RFC 9110 \u00a7Appendix A",
+        "RFC 9110 \u00a75.6.2"
+      ],
+      "evidence_retrieved": null,
+      "keyword_recall": null,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": null,
+      "citation_completeness": null,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 0.8889,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 35.71,
+        "dense_ms": 1.202,
+        "bm25_ms": 2.52,
+        "fuse_ms": 0.178,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 2.14,
+        "total_ms": 7675.212,
+        "generation_ms": 7629.543
+      },
+      "sentences": [
+        {
+          "sentence": "A token is a short textual identifier that does not include whitespace or delimiters [S5].",
+          "labels": [
+            "S5"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 0.8889,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q123",
+      "category": "ambiguous",
+      "query": "How long is the timeout?",
+      "answerable": false,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [],
+      "retrieved": [
+        "RFC 9110 \u00a715.6.5",
+        "RFC 9112 \u00a79.5",
+        "RFC 9110 \u00a715.5.9",
+        "RFC 9110 \u00a710.2.3",
+        "RFC 9114 \u00a75.1"
+      ],
+      "evidence_retrieved": null,
+      "keyword_recall": null,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": null,
+      "citation_completeness": null,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 39.82,
+        "dense_ms": 0.874,
+        "bm25_ms": 2.288,
+        "fuse_ms": 0.128,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 0.827,
+        "total_ms": 6716.664,
+        "generation_ms": 6669.279
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q124",
+      "category": "ambiguous",
+      "query": "Which one should I use?",
+      "answerable": false,
+      "abstained": false,
+      "answer": "A 300 response is heuristically cacheable [S3].",
+      "citations": [
+        "RFC 9110 \u00a715.4.1"
+      ],
+      "gold": [],
+      "retrieved": [
+        "RFC 2119 \u00a73",
+        "RFC 7234 \u00a74.3.1",
+        "RFC 9110 \u00a715.4.1",
+        "RFC 3986 \u00a73.4",
+        "RFC 3986 \u00a7Appendix C"
+      ],
+      "evidence_retrieved": null,
+      "keyword_recall": null,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": null,
+      "citation_completeness": null,
+      "n_citations": 1,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 0,
+      "mean_support_ratio": 1.0,
+      "supported_sentence_rate": 1.0,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 26.067,
+        "dense_ms": 1.687,
+        "bm25_ms": 0.522,
+        "fuse_ms": 0.106,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.63,
+        "total_ms": 6970.076,
+        "generation_ms": 6935.653
+      },
+      "sentences": [
+        {
+          "sentence": "A 300 response is heuristically cacheable [S3].",
+          "labels": [
+            "S3"
+          ],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": 1.0,
+          "supported": true
+        }
+      ]
+    },
+    {
+      "qid": "q140",
+      "category": "unanswerable",
+      "query": "What does the SameSite cookie attribute do?",
+      "answerable": false,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [],
+      "retrieved": [
+        "RFC 6265 \u00a78.6",
+        "RFC 6265 \u00a74.1.2.3",
+        "RFC 6265 \u00a75.3",
+        "RFC 6265 \u00a74.1.2.2",
+        "RFC 6265 \u00a74.2.2"
+      ],
+      "evidence_retrieved": null,
+      "keyword_recall": null,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": null,
+      "citation_completeness": null,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 34.334,
+        "dense_ms": 1.147,
+        "bm25_ms": 1.012,
+        "fuse_ms": 0.165,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.951,
+        "total_ms": 8115.927,
+        "generation_ms": 8072.37
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q141",
+      "category": "unanswerable",
+      "query": "What is the current price of an SSL certificate from DigiCert?",
+      "answerable": false,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE The question does not provide enough context or data to determine the current price of an SSL certificate from DigiCert.",
+      "citations": [],
+      "gold": [],
+      "retrieved": [
+        "RFC 6797 \u00a711.4.1",
+        "RFC 7517 \u00a74.9",
+        "RFC 7517 \u00a74.8",
+        "RFC 9116 \u00a75.7",
+        "RFC 7515 \u00a74.1.8"
+      ],
+      "evidence_retrieved": null,
+      "keyword_recall": null,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": null,
+      "citation_completeness": null,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 24.943,
+        "dense_ms": 1.025,
+        "bm25_ms": 2.394,
+        "fuse_ms": 0.116,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.416,
+        "total_ms": 8909.859,
+        "generation_ms": 8878.758
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE The question does not provide enough context or data to determine the current price of an SSL certificate from DigiCert.",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q142",
+      "category": "unanswerable",
+      "query": "How do I configure rate limiting in nginx?",
+      "answerable": false,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE To configure rate limiting in Nginx, refer to the documentation provided in the sources.",
+      "citations": [],
+      "gold": [],
+      "retrieved": [
+        "RFC 6585 \u00a74",
+        "RFC 9113 \u00a76.5.2",
+        "RFC 9113 \u00a76.5.2",
+        "RFC 9114 \u00a7A.3",
+        "RFC 6455 \u00a74.1"
+      ],
+      "evidence_retrieved": null,
+      "keyword_recall": null,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": null,
+      "citation_completeness": null,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 21.178,
+        "dense_ms": 0.847,
+        "bm25_ms": 1.692,
+        "fuse_ms": 0.152,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.004,
+        "total_ms": 7193.024,
+        "generation_ms": 7166.364
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE To configure rate limiting in Nginx, refer to the documentation provided in the sources.",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q143",
+      "category": "unanswerable",
+      "query": "What does the HTTP 499 status code mean?",
+      "answerable": false,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [],
+      "retrieved": [
+        "RFC 9110 \u00a715",
+        "RFC 6585 \u00a71",
+        "RFC 9457 \u00a73.1.2",
+        "RFC 9110 \u00a714.4",
+        "RFC 9110 \u00a715.6.6"
+      ],
+      "evidence_retrieved": null,
+      "keyword_recall": null,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": null,
+      "citation_completeness": null,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 14.065,
+        "dense_ms": 0.548,
+        "bm25_ms": 1.016,
+        "fuse_ms": 0.108,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 0.727,
+        "total_ms": 6768.209,
+        "generation_ms": 6748.703
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q144",
+      "category": "unanswerable",
+      "query": "Which company employs the author of RFC 9110 today?",
+      "answerable": false,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE The question asks which company employs the author of RFC 9110 today, but the provided information does not specify who the authors are.",
+      "citations": [],
+      "gold": [],
+      "retrieved": [
+        "RFC 7617 \u00a7B.3",
+        "RFC 9110 (Acknowledgements)",
+        "RFC 9110 (Acknowledgements)",
+        "RFC 6749 \u00a710.4",
+        "RFC 6265 \u00a77"
+      ],
+      "evidence_retrieved": null,
+      "keyword_recall": null,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": null,
+      "citation_completeness": null,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 25.468,
+        "dense_ms": 0.319,
+        "bm25_ms": 2.396,
+        "fuse_ms": 0.151,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 2.05,
+        "total_ms": 8136.584,
+        "generation_ms": 8104.518
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE The question asks which company employs the author of RFC 9110 today, but the provided information does not specify who the authors are.",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q145",
+      "category": "unanswerable",
+      "query": "What is the recommended maximum number of concurrent TCP connections per origin in HTTP/1.1?",
+      "answerable": false,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE The question asks for the recommendation regarding the maximum number of concurrent TCP connections per origin in HTTP/1.1, but the provided sources do not contain this information.",
+      "citations": [],
+      "gold": [],
+      "retrieved": [
+        "RFC 9113 \u00a71",
+        "RFC 9113 \u00a75.1.2",
+        "RFC 9112 \u00a79.4",
+        "RFC 9110 \u00a71.2",
+        "RFC 6455 \u00a74.1"
+      ],
+      "evidence_retrieved": null,
+      "keyword_recall": null,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": null,
+      "citation_completeness": null,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 22.066,
+        "dense_ms": 0.837,
+        "bm25_ms": 2.432,
+        "fuse_ms": 0.121,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.095,
+        "total_ms": 8702.849,
+        "generation_ms": 8675.023
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE The question asks for the recommendation regarding the maximum number of concurrent TCP connections per origin in HTTP/1.1, but the provided sources do not contain this information.",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q146",
+      "category": "unanswerable",
+      "query": "Summarise the deprecation timeline for TLS 1.0 announced by browser vendors.",
+      "answerable": false,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE The question asks about the deprecation timeline for TLS 1.0, but the provided sources do not contain information about this topic.",
+      "citations": [],
+      "gold": [],
+      "retrieved": [
+        "RFC 6749 \u00a71.6",
+        "RFC 9113 \u00a7Appendix B",
+        "RFC 6750 \u00a75.2",
+        "RFC 6749 \u00a71",
+        "RFC 9110 \u00a77.6.3"
+      ],
+      "evidence_retrieved": null,
+      "keyword_recall": null,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": null,
+      "citation_completeness": null,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [],
+      "timing": {
+        "embed_ms": 67.224,
+        "dense_ms": 1.112,
+        "bm25_ms": 5.376,
+        "fuse_ms": 0.206,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 3.782,
+        "total_ms": 7430.761,
+        "generation_ms": 7351.597
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE The question asks about the deprecation timeline for TLS 1.0, but the provided sources do not contain information about this topic.",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    },
+    {
+      "qid": "q147",
+      "category": "unanswerable",
+      "query": "What is the default value of the QUIC initial congestion window in RFC 9114?",
+      "answerable": false,
+      "abstained": true,
+      "answer": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+      "citations": [],
+      "gold": [],
+      "retrieved": [
+        "RFC 9114 \u00a77.2.4.2",
+        "RFC 9114 \u00a7A.3",
+        "RFC 9114 \u00a7A.3",
+        "RFC 9114 \u00a71.2",
+        "RFC 9113 \u00a76.9.2"
+      ],
+      "evidence_retrieved": null,
+      "keyword_recall": null,
+      "citation_valid": true,
+      "invalid_labels": [],
+      "citation_correct": null,
+      "citation_completeness": null,
+      "n_citations": 0,
+      "n_assertive_sentences": 1,
+      "n_assertive_uncited": 1,
+      "mean_support_ratio": null,
+      "supported_sentence_rate": null,
+      "warnings": [
+        "1 proposed claim(s) failed verification and were removed from the answer"
+      ],
+      "timing": {
+        "embed_ms": 38.674,
+        "dense_ms": 2.588,
+        "bm25_ms": 10.216,
+        "fuse_ms": 0.183,
+        "rerank_ms": 0.0,
+        "hydrate_ms": 1.175,
+        "total_ms": 9610.863,
+        "generation_ms": 9549.799
+      },
+      "sentences": [
+        {
+          "sentence": "INSUFFICIENT_EVIDENCE no proposed claim could be verified against a retrieved source",
+          "labels": [],
+          "unknown_labels": [],
+          "assertive": true,
+          "support_ratio": null,
+          "supported": false
+        }
+      ]
+    }
+  ]
+}

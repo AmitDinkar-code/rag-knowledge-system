@@ -1,0 +1,279 @@
+{
+  "corpus": "IETF RFCs -- HTTP / Web API protocol standards",
+  "document_count": 34,
+  "total_bytes": 2952623,
+  "documents": [
+    {
+      "rfc": 9110,
+      "title": "HTTP Semantics",
+      "path": "data/corpus/rfc9110.txt",
+      "bytes": 502941,
+      "sha256": "21c1cdce6ab0e5509b04d84a28000836c7a087cf786efe6f04877ebfff47232a",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc9110.txt"
+    },
+    {
+      "rfc": 9111,
+      "title": "HTTP Caching",
+      "path": "data/corpus/rfc9111.txt",
+      "bytes": 84477,
+      "sha256": "aeb52adb3279d5f23dae34f68af11bd5cef0a0aff7ffcd014c9ca93c5302cf3e",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc9111.txt"
+    },
+    {
+      "rfc": 9112,
+      "title": "HTTP/1.1",
+      "path": "data/corpus/rfc9112.txt",
+      "bytes": 109913,
+      "sha256": "e4f426bac6206b67fdf9e0da826154f70588db2133a0a86b15cde4ff725d8937",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc9112.txt"
+    },
+    {
+      "rfc": 9113,
+      "title": "HTTP/2",
+      "path": "data/corpus/rfc9113.txt",
+      "bytes": 191811,
+      "sha256": "a00ef91b64e111a282e77ec66980f5242e77c0bb5e33e0927e3b6757080506de",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc9113.txt"
+    },
+    {
+      "rfc": 9114,
+      "title": "HTTP/3",
+      "path": "data/corpus/rfc9114.txt",
+      "bytes": 155206,
+      "sha256": "6b84555c88eeebcf5d2b2e1d9d7b58630abc97ab877b2cf62dee4cd635db34e4",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc9114.txt"
+    },
+    {
+      "rfc": 9204,
+      "title": "QPACK Field Compression for HTTP/3",
+      "path": "data/corpus/rfc9204.txt",
+      "bytes": 99258,
+      "sha256": "926b4d7e9772b5c316fe87a1e160f5ced118101459ede5b13d11bf9a9273c931",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc9204.txt"
+    },
+    {
+      "rfc": 7541,
+      "title": "HPACK Header Compression for HTTP/2",
+      "path": "data/corpus/rfc7541.txt",
+      "bytes": 117827,
+      "sha256": "2239d7f8fb839b69ae2e928e685559b11376888269f131512197a0e3bacf7f7a",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc7541.txt"
+    },
+    {
+      "rfc": 6265,
+      "title": "HTTP State Management Mechanism (Cookies)",
+      "path": "data/corpus/rfc6265.txt",
+      "bytes": 79724,
+      "sha256": "dc4177094813e85a44a7897b892b76bc09160b3a03aea44f0f511f3a98f91933",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc6265.txt"
+    },
+    {
+      "rfc": 6455,
+      "title": "The WebSocket Protocol",
+      "path": "data/corpus/rfc6455.txt",
+      "bytes": 162067,
+      "sha256": "765775326aee0ecca9b04bde3fd1f52932d498e33e34e428bd61b8a24da0fa3b",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc6455.txt"
+    },
+    {
+      "rfc": 3986,
+      "title": "Uniform Resource Identifier (URI): Generic Syntax",
+      "path": "data/corpus/rfc3986.txt",
+      "bytes": 141811,
+      "sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc3986.txt"
+    },
+    {
+      "rfc": 8259,
+      "title": "The JavaScript Object Notation (JSON) Data Interchange Format",
+      "path": "data/corpus/rfc8259.txt",
+      "bytes": 28360,
+      "sha256": "61a5378f4255c720beb2a4b4a63b29540147c140f36988bf086291989b4cd2d7",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc8259.txt"
+    },
+    {
+      "rfc": 6902,
+      "title": "JavaScript Object Notation (JSON) Patch",
+      "path": "data/corpus/rfc6902.txt",
+      "bytes": 26405,
+      "sha256": "ded8fa1754ab1566fd72611c9d5bcde931cd2bdf8351889e2ef5b50efdf1eed4",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc6902.txt"
+    },
+    {
+      "rfc": 7396,
+      "title": "JSON Merge Patch",
+      "path": "data/corpus/rfc7396.txt",
+      "bytes": 12791,
+      "sha256": "545e1d61667c243ea14d6b1a56212370a26d46e1acd441803805fcdecd9164c6",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc7396.txt"
+    },
+    {
+      "rfc": 5789,
+      "title": "PATCH Method for HTTP",
+      "path": "data/corpus/rfc5789.txt",
+      "bytes": 21706,
+      "sha256": "9405262c2f3a33848c6cf1694e5e40222eb27a6858a6d93e70328b444d197e8f",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc5789.txt"
+    },
+    {
+      "rfc": 9457,
+      "title": "Problem Details for HTTP APIs",
+      "path": "data/corpus/rfc9457.txt",
+      "bytes": 34106,
+      "sha256": "f2b3db92fb0bf3489cb3841a0da0c0d88dff40797b64d40b6123085183886c7b",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc9457.txt"
+    },
+    {
+      "rfc": 6585,
+      "title": "Additional HTTP Status Codes",
+      "path": "data/corpus/rfc6585.txt",
+      "bytes": 17164,
+      "sha256": "f6d55d1b491cd515c35827cf9181753b23b2a68c4df14e56d83dc445b3876e58",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc6585.txt"
+    },
+    {
+      "rfc": 8288,
+      "title": "Web Linking",
+      "path": "data/corpus/rfc8288.txt",
+      "bytes": 50797,
+      "sha256": "820f624e0b0884af5c732e8087a65182452e49f2f49cd784ad7c30e16a4fc35d",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc8288.txt"
+    },
+    {
+      "rfc": 6454,
+      "title": "The Web Origin Concept",
+      "path": "data/corpus/rfc6454.txt",
+      "bytes": 41363,
+      "sha256": "6a42d01bf407e87255e3bd8d870fda0f473e09f3272592ba438b57c983bc5399",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc6454.txt"
+    },
+    {
+      "rfc": 6797,
+      "title": "HTTP Strict Transport Security (HSTS)",
+      "path": "data/corpus/rfc6797.txt",
+      "bytes": 103554,
+      "sha256": "7cefa03f77547532580b7f877b4e6388bb66c20631b624667a0065c14ae3d364",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc6797.txt"
+    },
+    {
+      "rfc": 9116,
+      "title": "A File Format to Aid in Security Vulnerability Disclosure",
+      "path": "data/corpus/rfc9116.txt",
+      "bytes": 45129,
+      "sha256": "79d19ce7a4a35496981095a27fd992797a9fc4d6f3649c2a1e14f494607c61f9",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc9116.txt"
+    },
+    {
+      "rfc": 8615,
+      "title": "Well-Known Uniform Resource Identifiers",
+      "path": "data/corpus/rfc8615.txt",
+      "bytes": 26866,
+      "sha256": "02d45caeb86c00197d30428472102bb558881fa61937804330c1242a0be5b5dc",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc8615.txt"
+    },
+    {
+      "rfc": 6749,
+      "title": "The OAuth 2.0 Authorization Framework",
+      "path": "data/corpus/rfc6749.txt",
+      "bytes": 163498,
+      "sha256": "f204fc8661d6c92d2ec6e0b54808f961a9ad26e792f57f312d9528335519bd71",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc6749.txt"
+    },
+    {
+      "rfc": 6750,
+      "title": "OAuth 2.0 Authorization Framework: Bearer Token Usage",
+      "path": "data/corpus/rfc6750.txt",
+      "bytes": 38949,
+      "sha256": "9dc385cf4ecdd85024e5a95e447ede9230e11700bf35251906b25b37557d604b",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc6750.txt"
+    },
+    {
+      "rfc": 7636,
+      "title": "Proof Key for Code Exchange by OAuth Public Clients",
+      "path": "data/corpus/rfc7636.txt",
+      "bytes": 39482,
+      "sha256": "1972e5d81cbaba7066cfd46374207bc2b4546b085ed5dd9b034e79e023e0ca31",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc7636.txt"
+    },
+    {
+      "rfc": 8252,
+      "title": "OAuth 2.0 for Native Apps",
+      "path": "data/corpus/rfc8252.txt",
+      "bytes": 49680,
+      "sha256": "4233c0650ec7e7918c20e0fde2dc565f85e2aa2d4c18123e3cd834295c2f68d0",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc8252.txt"
+    },
+    {
+      "rfc": 7519,
+      "title": "JSON Web Token (JWT)",
+      "path": "data/corpus/rfc7519.txt",
+      "bytes": 63039,
+      "sha256": "fecd930e9ccf2276b95c0017c6c4ff5d09352e4bc3c7629946447894e0f97248",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc7519.txt"
+    },
+    {
+      "rfc": 7515,
+      "title": "JSON Web Signature (JWS)",
+      "path": "data/corpus/rfc7515.txt",
+      "bytes": 131110,
+      "sha256": "ecbf84674118e62526511c1237e1deaa86aada86d25b247623a2a7e04ae62e40",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc7515.txt"
+    },
+    {
+      "rfc": 7517,
+      "title": "JSON Web Key (JWK)",
+      "path": "data/corpus/rfc7517.txt",
+      "bytes": 93906,
+      "sha256": "681c19b92a85068716b7e89c5815aa821bd3f11c755ff1c641b40ae9851bb33c",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc7517.txt"
+    },
+    {
+      "rfc": 7518,
+      "title": "JSON Web Algorithms (JWA)",
+      "path": "data/corpus/rfc7518.txt",
+      "bytes": 155905,
+      "sha256": "9a9ae524b09ea700ad3f189bac115df95ba69af84b26ffdbe3cdfb8d2152b1fc",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc7518.txt"
+    },
+    {
+      "rfc": 7617,
+      "title": "The 'Basic' HTTP Authentication Scheme",
+      "path": "data/corpus/rfc7617.txt",
+      "bytes": 30163,
+      "sha256": "bc941321da9912fbb1bc92ad1820848ddfd3283dbfbc30f26ea2800bdaf541db",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc7617.txt"
+    },
+    {
+      "rfc": 6238,
+      "title": "TOTP: Time-Based One-Time Password Algorithm",
+      "path": "data/corpus/rfc6238.txt",
+      "bytes": 32174,
+      "sha256": "82947ed9064450850547f55959dc79d2de775f0fa33f7b3f9622fb6c93e69a7a",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc6238.txt"
+    },
+    {
+      "rfc": 2119,
+      "title": "Key words for use in RFCs to Indicate Requirement Levels",
+      "path": "data/corpus/rfc2119.txt",
+      "bytes": 4723,
+      "sha256": "3c2ceb7bfc84cd34720f4a5271338ab9d8280d34bdd1eb250c64306202f2ed8b",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc2119.txt"
+    },
+    {
+      "rfc": 8174,
+      "title": "Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words",
+      "path": "data/corpus/rfc8174.txt",
+      "bytes": 6071,
+      "sha256": "5ca0e2f90be0bc5928ee465f76518fee316dfa775aed885658a29a419cc293b7",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc8174.txt"
+    },
+    {
+      "rfc": 7234,
+      "title": "HTTP/1.1 Caching (obsoleted by RFC 9111)",
+      "path": "data/corpus/rfc7234.txt",
+      "bytes": 90647,
+      "sha256": "1d084238ae6692d1e3322fa0850dbb9596812332d92b76d9a815c5ed9b600dea",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc7234.txt"
+    }
+  ]
+}

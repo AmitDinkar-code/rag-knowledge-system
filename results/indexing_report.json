@@ -1,0 +1,404 @@
+{
+  "documents_seen": 34,
+  "documents_indexed": 34,
+  "documents_unchanged": 0,
+  "documents_rejected": 0,
+  "chunks_added": 2779,
+  "chunks_deduped": 4,
+  "cross_document_duplicates": 11,
+  "chunks_total": 2779,
+  "parse_seconds": 0.176,
+  "embed_seconds": 53.589,
+  "bm25_seconds": 0.35,
+  "total_seconds": 54.24,
+  "outcomes": [
+    {
+      "doc_id": "rfc2119",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc2119.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 11,
+      "chunks_deduped": 0,
+      "sections": 12,
+      "raw_bytes": 4723
+    },
+    {
+      "doc_id": "rfc3986",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc3986.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 122,
+      "chunks_deduped": 0,
+      "sections": 81,
+      "raw_bytes": 141811
+    },
+    {
+      "doc_id": "rfc5789",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc5789.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 22,
+      "chunks_deduped": 0,
+      "sections": 20,
+      "raw_bytes": 21706
+    },
+    {
+      "doc_id": "rfc6238",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc6238.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 28,
+      "chunks_deduped": 0,
+      "sections": 24,
+      "raw_bytes": 32174
+    },
+    {
+      "doc_id": "rfc6265",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc6265.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 77,
+      "chunks_deduped": 0,
+      "sections": 66,
+      "raw_bytes": 79724
+    },
+    {
+      "doc_id": "rfc6454",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc6454.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 38,
+      "chunks_deduped": 0,
+      "sections": 42,
+      "raw_bytes": 41363
+    },
+    {
+      "doc_id": "rfc6455",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc6455.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 145,
+      "chunks_deduped": 0,
+      "sections": 94,
+      "raw_bytes": 162067
+    },
+    {
+      "doc_id": "rfc6585",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc6585.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 20,
+      "chunks_deduped": 0,
+      "sections": 24,
+      "raw_bytes": 17164
+    },
+    {
+      "doc_id": "rfc6749",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc6749.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 150,
+      "chunks_deduped": 1,
+      "sections": 125,
+      "raw_bytes": 163498
+    },
+    {
+      "doc_id": "rfc6750",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc6750.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 36,
+      "chunks_deduped": 0,
+      "sections": 32,
+      "raw_bytes": 38949
+    },
+    {
+      "doc_id": "rfc6797",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc6797.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 102,
+      "chunks_deduped": 0,
+      "sections": 84,
+      "raw_bytes": 103554
+    },
+    {
+      "doc_id": "rfc6902",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc6902.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 37,
+      "chunks_deduped": 0,
+      "sections": 40,
+      "raw_bytes": 26405
+    },
+    {
+      "doc_id": "rfc7234",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc7234.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 93,
+      "chunks_deduped": 0,
+      "sections": 80,
+      "raw_bytes": 90647
+    },
+    {
+      "doc_id": "rfc7396",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc7396.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 13,
+      "chunks_deduped": 0,
+      "sections": 16,
+      "raw_bytes": 12791
+    },
+    {
+      "doc_id": "rfc7515",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc7515.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 112,
+      "chunks_deduped": 0,
+      "sections": 88,
+      "raw_bytes": 131110
+    },
+    {
+      "doc_id": "rfc7517",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc7517.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 82,
+      "chunks_deduped": 0,
+      "sections": 63,
+      "raw_bytes": 93906
+    },
+    {
+      "doc_id": "rfc7518",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc7518.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 162,
+      "chunks_deduped": 0,
+      "sections": 120,
+      "raw_bytes": 155905
+    },
+    {
+      "doc_id": "rfc7519",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc7519.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 63,
+      "chunks_deduped": 0,
+      "sections": 57,
+      "raw_bytes": 63039
+    },
+    {
+      "doc_id": "rfc7541",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc7541.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 97,
+      "chunks_deduped": 0,
+      "sections": 76,
+      "raw_bytes": 117827
+    },
+    {
+      "doc_id": "rfc7617",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc7617.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 26,
+      "chunks_deduped": 0,
+      "sections": 23,
+      "raw_bytes": 30163
+    },
+    {
+      "doc_id": "rfc7636",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc7636.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 36,
+      "chunks_deduped": 0,
+      "sections": 37,
+      "raw_bytes": 39482
+    },
+    {
+      "doc_id": "rfc8174",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc8174.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 8,
+      "chunks_deduped": 0,
+      "sections": 11,
+      "raw_bytes": 6071
+    },
+    {
+      "doc_id": "rfc8252",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc8252.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 46,
+      "chunks_deduped": 0,
+      "sections": 42,
+      "raw_bytes": 49680
+    },
+    {
+      "doc_id": "rfc8259",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc8259.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 26,
+      "chunks_deduped": 0,
+      "sections": 30,
+      "raw_bytes": 28360
+    },
+    {
+      "doc_id": "rfc8288",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc8288.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 47,
+      "chunks_deduped": 0,
+      "sections": 42,
+      "raw_bytes": 50797
+    },
+    {
+      "doc_id": "rfc8615",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc8615.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 23,
+      "chunks_deduped": 0,
+      "sections": 23,
+      "raw_bytes": 26866
+    },
+    {
+      "doc_id": "rfc9110",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc9110.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 463,
+      "chunks_deduped": 3,
+      "sections": 310,
+      "raw_bytes": 502941
+    },
+    {
+      "doc_id": "rfc9111",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc9111.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 91,
+      "chunks_deduped": 0,
+      "sections": 75,
+      "raw_bytes": 84477
+    },
+    {
+      "doc_id": "rfc9112",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc9112.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 110,
+      "chunks_deduped": 0,
+      "sections": 82,
+      "raw_bytes": 109913
+    },
+    {
+      "doc_id": "rfc9113",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc9113.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 179,
+      "chunks_deduped": 0,
+      "sections": 105,
+      "raw_bytes": 191811
+    },
+    {
+      "doc_id": "rfc9114",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc9114.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 142,
+      "chunks_deduped": 0,
+      "sections": 95,
+      "raw_bytes": 155206
+    },
+    {
+      "doc_id": "rfc9116",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc9116.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 47,
+      "chunks_deduped": 0,
+      "sections": 44,
+      "raw_bytes": 45129
+    },
+    {
+      "doc_id": "rfc9204",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc9204.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 94,
+      "chunks_deduped": 0,
+      "sections": 81,
+      "raw_bytes": 99258
+    },
+    {
+      "doc_id": "rfc9457",
+      "path": "/Users/virajvekariya/Desktop/Competition/Prem/rag-knowledge-system/data/corpus/rfc9457.txt",
+      "status": "indexed",
+      "reason": "",
+      "chunks_added": 31,
+      "chunks_deduped": 0,
+      "sections": 30,
+      "raw_bytes": 34106
+    }
+  ],
+  "environment": {
+    "python": "3.13.9",
+    "platform": "Darwin 27.0.0 arm64",
+    "processor": "arm",
+    "torch": "2.13.0",
+    "device": "mps"
+  },
+  "embedding": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "pooling": "cls",
+    "normalized": true,
+    "dim": 384,
+    "max_seq_length": 512,
+    "device": "mps",
+    "query_prefix": "Represent this sentence for searching relevant passages: "
+  },
+  "chunking": {
+    "target_tokens": 220,
+    "overlap_tokens": 40,
+    "max_tokens": 512
+  },
+  "token_distribution": {
+    "count": 2779,
+    "mean": 135.48,
+    "min": 8,
+    "p25": 77,
+    "median": 139,
+    "p75": 196,
+    "p95": 223,
+    "max": 466
+  },
+  "bm25": {
+    "k1": 1.2,
+    "b": 0.75,
+    "stemming": true,
+    "expand_compounds": true
+  },
+  "wall_seconds": 54.912,
+  "storage": {
+    "files": {
+      "bm25.pkl": 2683822,
+      "metadata.sqlite3": 5165056,
+      "vector_meta.json": 56397,
+      "vectors.npy": 4268672
+    },
+    "transient": {},
+    "total_bytes": 12173947
+  }
+}

@@ -1,0 +1,473 @@
+{
+  "_comment": "Machine-readable registry binding every numeric claim in CV_POINTERS_PRODUCTION_RAG.md to the results file it came from. Check G12 resolves each value from the named file and fails on any mismatch, any unresolvable source, or any number quoted in the evidence table that is not registered here.",
+  "claims": [
+    {
+      "id": "corpus.documents",
+      "metric": "documents indexed",
+      "claimed": 34,
+      "doc_text": "34",
+      "source": {
+        "file": "results/indexing_report.json",
+        "path": [
+          "documents_indexed"
+        ]
+      }
+    },
+    {
+      "id": "corpus.chunks",
+      "metric": "chunks indexed",
+      "claimed": 2779,
+      "doc_text": "2,779",
+      "source": {
+        "file": "results/indexing_report.json",
+        "path": [
+          "chunks_total"
+        ]
+      }
+    },
+    {
+      "id": "index.build_seconds",
+      "metric": "index build wall time (s) -- load-dependent, see note",
+      "claimed": 54.24,
+      "tolerance": 0.02,
+      "doc_text": "54.2",
+      "source": {
+        "file": "results/indexing_report.json",
+        "path": [
+          "total_seconds"
+        ]
+      },
+      "note": "Wall time varies with machine load: 54.2 s and 73.8 s were both measured on the same machine for the same corpus. Quoted as a range in prose; the registry pins the value in the current results file."
+    },
+    {
+      "id": "baseline.minilm.recall5",
+      "metric": "Recall@5, dense baseline (MiniLM-L6)",
+      "claimed": 0.576923,
+      "tolerance": 1e-05,
+      "doc_text": "0.5769",
+      "source": {
+        "file": "results/retrieval_dense_summary.csv",
+        "row": [
+          "run",
+          "dense_minilm_c220"
+        ],
+        "column": "recall@5"
+      }
+    },
+    {
+      "id": "baseline.minilm.mrr",
+      "metric": "MRR, dense baseline (MiniLM-L6)",
+      "claimed": 0.500664,
+      "tolerance": 1e-05,
+      "doc_text": "0.5007",
+      "source": {
+        "file": "results/retrieval_dense_summary.csv",
+        "row": [
+          "run",
+          "dense_minilm_c220"
+        ],
+        "column": "mrr"
+      }
+    },
+    {
+      "id": "chosen.bge.recall5",
+      "metric": "Recall@5, chosen encoder (BGE-small)",
+      "claimed": 0.711538,
+      "tolerance": 1e-05,
+      "doc_text": "0.7115",
+      "source": {
+        "file": "results/retrieval_dense_summary.csv",
+        "row": [
+          "run",
+          "dense_bge_c220"
+        ],
+        "column": "recall@5"
+      }
+    },
+    {
+      "id": "chosen.bge.mrr",
+      "metric": "MRR, chosen encoder (BGE-small)",
+      "claimed": 0.611699,
+      "tolerance": 1e-05,
+      "doc_text": "0.6117",
+      "source": {
+        "file": "results/retrieval_dense_summary.csv",
+        "row": [
+          "run",
+          "dense_bge_c220"
+        ],
+        "column": "mrr"
+      }
+    },
+    {
+      "id": "chosen.bge.hit5",
+      "metric": "Hit@5, chosen encoder (BGE-small)",
+      "claimed": 0.807692,
+      "tolerance": 1e-05,
+      "doc_text": "0.8077",
+      "source": {
+        "file": "results/retrieval_dense_summary.csv",
+        "row": [
+          "run",
+          "dense_bge_c220"
+        ],
+        "column": "hit@5"
+      }
+    },
+    {
+      "id": "bm25.recall5",
+      "metric": "Recall@5, BM25 alone",
+      "claimed": 0.551282,
+      "tolerance": 1e-05,
+      "doc_text": "0.5513",
+      "source": {
+        "file": "results/retrieval_hybrid_summary.csv",
+        "row": [
+          "run",
+          "bm25_only"
+        ],
+        "column": "recall@5"
+      }
+    },
+    {
+      "id": "hybrid.minilm.recall5",
+      "metric": "Recall@5, hybrid weighted 0.5 on MiniLM index",
+      "claimed": 0.647436,
+      "tolerance": 1e-05,
+      "doc_text": "0.6474",
+      "source": {
+        "file": "results/retrieval_hybrid_summary.csv",
+        "row": [
+          "run",
+          "hybrid_weighted_0.5"
+        ],
+        "column": "recall@5"
+      }
+    },
+    {
+      "id": "rerank.off.recall5",
+      "metric": "Recall@5, weak first stage, reranking off",
+      "claimed": 0.599359,
+      "tolerance": 1e-05,
+      "doc_text": "0.5994",
+      "source": {
+        "file": "results/retrieval_rerank_summary.csv",
+        "row": [
+          "run",
+          "rerank_off"
+        ],
+        "column": "recall@5"
+      }
+    },
+    {
+      "id": "rerank.on.recall5",
+      "metric": "Recall@5, weak first stage, reranking at depth 30",
+      "claimed": 0.669872,
+      "tolerance": 1e-05,
+      "doc_text": "0.6699",
+      "source": {
+        "file": "results/retrieval_rerank_summary.csv",
+        "row": [
+          "run",
+          "rerank_in30"
+        ],
+        "column": "recall@5"
+      }
+    },
+    {
+      "id": "rerank.off.p50",
+      "metric": "p50 latency, weak first stage, reranking off (ms)",
+      "claimed": 27.234,
+      "tolerance": 0.02,
+      "doc_text": "27.2",
+      "source": {
+        "file": "results/retrieval_rerank_summary.csv",
+        "row": [
+          "run",
+          "rerank_off"
+        ],
+        "column": "latency_p50_ms"
+      }
+    },
+    {
+      "id": "rerank.on.p50",
+      "metric": "p50 latency, weak first stage, reranking at depth 30 (ms)",
+      "claimed": 396.62,
+      "tolerance": 0.02,
+      "doc_text": "396.6",
+      "source": {
+        "file": "results/retrieval_rerank_summary.csv",
+        "row": [
+          "run",
+          "rerank_in30"
+        ],
+        "column": "latency_p50_ms"
+      }
+    },
+    {
+      "id": "final.hybrid.recall5",
+      "metric": "Recall@5, final hybrid (BGE + weighted 0.5)",
+      "claimed": 0.682692,
+      "tolerance": 1e-05,
+      "doc_text": "0.6827",
+      "source": {
+        "file": "results/retrieval_final_summary.csv",
+        "row": [
+          "run",
+          "final_weighted_0.5"
+        ],
+        "column": "recall@5"
+      }
+    },
+    {
+      "id": "final.hybrid.mrr",
+      "metric": "MRR, final hybrid (BGE + weighted 0.5)",
+      "claimed": 0.591209,
+      "tolerance": 1e-05,
+      "doc_text": "0.5912",
+      "source": {
+        "file": "results/retrieval_final_summary.csv",
+        "row": [
+          "run",
+          "final_weighted_0.5"
+        ],
+        "column": "mrr"
+      }
+    },
+    {
+      "id": "final.hybrid.p50",
+      "metric": "p50 retrieval latency, final hybrid (ms)",
+      "claimed": 14.663,
+      "tolerance": 0.02,
+      "doc_text": "14.7",
+      "source": {
+        "file": "results/retrieval_final_summary.csv",
+        "row": [
+          "run",
+          "final_weighted_0.5"
+        ],
+        "column": "latency_p50_ms"
+      }
+    },
+    {
+      "id": "final.rerank10.p50",
+      "metric": "p50 latency, final hybrid + reranking depth 10 (ms)",
+      "claimed": 113.694,
+      "tolerance": 0.02,
+      "doc_text": "113.7",
+      "source": {
+        "file": "results/retrieval_final_summary.csv",
+        "row": [
+          "run",
+          "final_weighted_0.5_rerank10"
+        ],
+        "column": "latency_p50_ms"
+      }
+    },
+    {
+      "id": "sig.encoder.recall5.diff",
+      "metric": "Recall@5 absolute gain, MiniLM -> BGE",
+      "claimed": 0.134615,
+      "tolerance": 1e-05,
+      "doc_text": "+0.1346",
+      "source": {
+        "file": "results/compare_minilm_vs_bge.json",
+        "path": [
+          "metrics",
+          "recall@5",
+          "difference"
+        ]
+      }
+    },
+    {
+      "id": "sig.encoder.recall5.ci_low",
+      "metric": "Recall@5 95% CI lower bound, MiniLM -> BGE",
+      "claimed": 0.028846,
+      "tolerance": 1e-05,
+      "doc_text": "+0.0288",
+      "source": {
+        "file": "results/compare_minilm_vs_bge.json",
+        "path": [
+          "metrics",
+          "recall@5",
+          "ci95_low"
+        ]
+      }
+    },
+    {
+      "id": "sig.encoder.mrr.diff",
+      "metric": "MRR absolute gain, MiniLM -> BGE",
+      "claimed": 0.111035,
+      "tolerance": 1e-05,
+      "doc_text": "+0.1110",
+      "source": {
+        "file": "results/compare_minilm_vs_bge.json",
+        "path": [
+          "metrics",
+          "mrr",
+          "difference"
+        ]
+      }
+    },
+    {
+      "id": "sig.rerank.weak.recall5.diff",
+      "metric": "Recall@5 gain from reranking over a weak first stage",
+      "claimed": 0.070513,
+      "tolerance": 1e-05,
+      "doc_text": "+0.0705",
+      "source": {
+        "file": "results/compare_rerank_minilm.json",
+        "path": [
+          "metrics",
+          "recall@5",
+          "difference"
+        ]
+      }
+    },
+    {
+      "id": "sig.rerank.weak.recall5.ci_low",
+      "metric": "Recall@5 95% CI lower bound, reranking over a weak first stage",
+      "claimed": 0.003205,
+      "tolerance": 1e-05,
+      "doc_text": "+0.0032",
+      "source": {
+        "file": "results/compare_rerank_minilm.json",
+        "path": [
+          "metrics",
+          "recall@5",
+          "ci95_low"
+        ]
+      }
+    },
+    {
+      "id": "vector.flat.p50",
+      "metric": "flat vector search p50 (ms)",
+      "claimed": 0.0758,
+      "tolerance": 0.35,
+      "doc_text": "0.076",
+      "source": {
+        "file": "results/vector_backend_benchmark.json",
+        "path": [
+          "backends",
+          "flat",
+          "latency_ms",
+          "p50"
+        ]
+      }
+    },
+    {
+      "id": "vector.faiss.recall",
+      "metric": "FAISS HNSW recall relative to exact search",
+      "claimed": 0.9985,
+      "tolerance": 0.01,
+      "doc_text": "0.9985",
+      "source": {
+        "file": "results/vector_backend_benchmark.json",
+        "path": [
+          "backends",
+          "faiss",
+          "recall_vs_exact"
+        ]
+      }
+    },
+    {
+      "id": "latency.hybrid.p50",
+      "metric": "hybrid retrieval p50 (ms)",
+      "claimed": 18.525,
+      "tolerance": 0.02,
+      "doc_text": "18.525",
+      "source": {
+        "file": "LATENCY_RESULTS.csv",
+        "row": [
+          "scenario",
+          "retrieval_hybrid"
+        ],
+        "column": "p50_ms"
+      }
+    },
+    {
+      "id": "latency.bm25.p50",
+      "metric": "BM25 retrieval p50 (ms)",
+      "claimed": 0.32,
+      "tolerance": 0.05,
+      "doc_text": "0.320",
+      "source": {
+        "file": "LATENCY_RESULTS.csv",
+        "row": [
+          "scenario",
+          "retrieval_bm25"
+        ],
+        "column": "p50_ms"
+      }
+    },
+    {
+      "id": "latency.e2e.p50",
+      "metric": "end-to-end p50 with generation (ms)",
+      "claimed": 16790.29,
+      "tolerance": 0.02,
+      "doc_text": "16,790",
+      "source": {
+        "file": "LATENCY_RESULTS.csv",
+        "row": [
+          "scenario",
+          "end_to_end_with_generation"
+        ],
+        "column": "p50_ms"
+      }
+    },
+    {
+      "id": "tests.count",
+      "metric": "passing tests",
+      "claimed": 86,
+      "doc_text": "86",
+      "source": {
+        "file": "results/test_report.json",
+        "path": [
+          "passed"
+        ]
+      }
+    },
+    {
+      "id": "load.requests_total",
+      "metric": "load-test requests with zero errors",
+      "claimed": 200,
+      "doc_text": "1,000 requests, 0 client errors",
+      "source": {
+        "file": "results/load_test_report.json",
+        "path": [
+          "runs",
+          0,
+          "requests"
+        ]
+      }
+    },
+    {
+      "id": "load.errors_c16",
+      "metric": "errors at concurrency 16",
+      "claimed": 0,
+      "doc_text": "0 |",
+      "source": {
+        "file": "results/load_test_report.json",
+        "path": [
+          "runs",
+          4,
+          "errors"
+        ]
+      }
+    },
+    {
+      "id": "index.storage_bytes",
+      "metric": "persistent index size on disk (bytes)",
+      "claimed": 12173947,
+      "tolerance": 1e-06,
+      "doc_text": "12.17 MB",
+      "source": {
+        "file": "results/indexing_report.json",
+        "path": [
+          "storage",
+          "total_bytes"
+        ]
+      }
+    }
+  ]
+}

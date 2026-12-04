@@ -1,0 +1,85 @@
+{
+  "environment": {
+    "platform": "Darwin arm64",
+    "python": "3.13.9",
+    "timestamp": "2026-09-11T16:58:29"
+  },
+  "base_url": "http://127.0.0.1:8000",
+  "generate": true,
+  "top_k": 5,
+  "service_health": {
+    "status": "ok",
+    "ready": true,
+    "uptime_seconds": 28.94,
+    "documents": 34,
+    "chunks": 2779,
+    "index_backend": "flat",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "detail": {
+      "load_error": null,
+      "counters": {
+        "queries": 800,
+        "errors": 0,
+        "abstentions": 800,
+        "ingests": 0,
+        "retrieval_only": 800
+      }
+    }
+  },
+  "runs": [
+    {
+      "concurrency": 1,
+      "requests": 12,
+      "generate": true,
+      "wall_seconds": 123.33,
+      "throughput_rps": 0.1,
+      "success": 12,
+      "errors": 0,
+      "error_rate": 0.0,
+      "status_codes": {
+        "200": 12
+      },
+      "p50_ms": 9642.91,
+      "p95_ms": 13719.72,
+      "p99_ms": 13719.72,
+      "mean_ms": 10276.55,
+      "max_ms": 13719.72
+    },
+    {
+      "concurrency": 2,
+      "requests": 12,
+      "generate": true,
+      "wall_seconds": 197.755,
+      "throughput_rps": 0.06,
+      "success": 12,
+      "errors": 0,
+      "error_rate": 0.0,
+      "status_codes": {
+        "200": 12
+      },
+      "p50_ms": 27436.1,
+      "p95_ms": 61307.15,
+      "p99_ms": 61307.15,
+      "mean_ms": 31676.5,
+      "max_ms": 61307.15
+    },
+    {
+      "concurrency": 4,
+      "requests": 12,
+      "generate": true,
+      "wall_seconds": 232.523,
+      "throughput_rps": 0.05,
+      "success": 12,
+      "errors": 0,
+      "error_rate": 0.0,
+      "status_codes": {
+        "200": 12
+      },
+      "p50_ms": 63481.48,
+      "p95_ms": 142999.74,
+      "p99_ms": 142999.74,
+      "mean_ms": 71111.15,
+      "max_ms": 142999.74
+    }
+  ]
+}
